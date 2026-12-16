@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medicine Reminders | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+
+<body>
+
+    <!-- MEDICINE REMINDER NAVIGATION -->
+
+    <header class="dashboard-header">
+
+        <div class="logo">
+            <h2>HealthCare+</h2>
+        </div>
+
+        <nav class="dashboard-nav">
+
+            <a href="dashboard.html" >Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="my-appointments.html">Appointments</a>
+            <a href="medical-records.html">Medical Records</a>
+            <a href="medicine-reminder.html" class="active">Medicine Reminders</a>
+            <a href="emergency-access.html">Emergency Access</a>
+            <a href="healthcare-schemes.html">Healthcare Schemes</a>
+            <a href="profile.html">Profile</a>
+
+        </nav>
+
+    </header>
+
+    <!-- MEDICINE REMINDER HERO SECTION -->
+
+    <section class="medicine-hero">
+
+        <h1>Medicine Reminders 💊</h1>
+
+        <p>
+            Manage your daily medicines, track dosage schedules
+            and stay consistent with your medication routine.
+        </p>
+
+    </section>
+
+    <!-- MEDICINE SUMMARY SECTION -->
+
+    <section class="medicine-summary-section">
+
+        <div class="medicine-summary-container">
+
+            <div class="medicine-summary-card">
+                <h3>Total Medicines</h3>
+                <h2 id="total-medicines">04</h2>
+                <p>Currently scheduled</p>
+            </div>
+
+            <div class="medicine-summary-card">
+                <h3>Taken Today</h3>
+                <h2 id="taken-count">01</h2>
+                <p>Successfully taken</p>
+            </div>
+
+            <div class="medicine-summary-card">
+                <h3>Pending</h3>
+                <h2 id="pending-count">02</h2>
+                <p>Waiting to be taken</p>
+            </div>
+
+            <div class="medicine-summary-card">
+                <h3>Missed</h3>
+                <h2 id="missed-count">01</h2>
+                <p>Missed reminders</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DAILY MEDICINE SCHEDULE -->
+
+    <section class="medicine-schedule-section" id="medicine-schedule">
+
+        <div class="section-title">
+            <h2>Today's Medicine Schedule 📅</h2>
+            <p>Track your daily medicine timings and status.</p>
+        </div>
+
+        <div class="medicine-list">
+
+            <!-- MEDICINE 1 -->
+
+            <div class="medicine-card">
+
+                <div class="medicine-card-header">
+                    <h3>Paracetamol</h3>
+                    <span class="medicine-status taken-status">Taken</span>
+                </div>
+
+                <p><strong>Dosage:</strong> 500 mg</p>
+                <p><strong>Frequency:</strong> Twice a day</p>
+                <p><strong>Reminder Time:</strong> 08:00 AM</p>
+                <p><strong>Instructions:</strong> As prescribed by doctor</p>
+
+                <button type="button" class="mark-taken-btn" disabled>
+                    Already Taken ✔
+                </button>
+
+            </div>
+
+            <!-- MEDICINE 2 -->
+
+            <div class="medicine-card">
+
+                <div class="medicine-card-header">
+                    <h3>Vitamin D</h3>
+                    <span class="medicine-status pending-status">Pending</span>
+                </div>
+
+                <p><strong>Dosage:</strong> 1000 IU</p>
+                <p><strong>Frequency:</strong> Once a day</p>
+                <p><strong>Reminder Time:</strong> 01:00 PM</p>
+                <p><strong>Instructions:</strong> As prescribed by doctor</p>
+
+                <button type="button" class="mark-taken-btn">
+                    Mark as Taken
+                </button>
+
+            </div>
+
+            <!-- MEDICINE 3 -->
+
+            <div class="medicine-card">
+
+                <div class="medicine-card-header">
+                    <h3>Calcium Supplement</h3>
+                    <span class="medicine-status missed-status">Missed</span>
+                </div>
+
+                <p><strong>Dosage:</strong> 500 mg</p>
+                <p><strong>Frequency:</strong> Once a day</p>
+                <p><strong>Reminder Time:</strong> 06:00 PM</p>
+                <p><strong>Instructions:</strong> As prescribed by doctor</p>
+
+                <button type="button" class="mark-taken-btn">
+                    Mark as Taken
+                </button>
+
+            </div>
+
+            <!-- MEDICINE 4 -->
+
+            <div class="medicine-card">
+
+                <div class="medicine-card-header">
+                    <h3>Vitamin B12</h3>
+                    <span class="medicine-status pending-status">Pending</span>
+                </div>
+
+                <p><strong>Dosage:</strong> 1500 mcg</p>
+                <p><strong>Frequency:</strong> Once a day</p>
+                <p><strong>Reminder Time:</strong> 09:00 PM</p>
+                <p><strong>Instructions:</strong> As prescribed by doctor</p>
+
+                <button type="button" class="mark-taken-btn">
+                    Mark as Taken
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MEDICINE REMINDER INFORMATION -->
+
+    <section class="medicine-information-section">
+
+        <div class="section-title">
+            <h2>Medication Guidelines 💡</h2>
+            <p>Helpful reminders for managing your medication routine.</p>
+        </div>
+
+        <div class="medicine-information-container">
+
+            <div class="medicine-info-card">
+                <div class="medicine-info-icon">⏰</div>
+                <h3>Follow Your Schedule</h3>
+                <p>
+                    Follow the medicine timings prescribed by your doctor
+                    and maintain a consistent routine.
+                </p>
+            </div>
+
+            <div class="medicine-info-card">
+                <div class="medicine-info-icon">📋</div>
+                <h3>Check Your Prescription</h3>
+                <p>
+                    Refer to your doctor's prescription for dosage
+                    and medicine instructions.
+                </p>
+            </div>
+
+            <div class="medicine-info-card">
+                <div class="medicine-info-icon">👨‍⚕️</div>
+                <h3>Consult Your Doctor</h3>
+                <p>
+                    Contact your healthcare professional if you have
+                    questions about your medication.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MEDICINE REMINDER FOOTER -->
+
+    <footer class="dashboard-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>HealthCare+</h2>
+                <p>Your Health, Our Priority.</p>
+                <p>Making healthcare accessible, simple and convenient for everyone.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="find-doctors.html">Find Doctors</a>
+                <a href="book-appointment.html">Book Appointment</a>
+                <a href="my-appointments.html">My Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+                <a href="medicine-reminder.html">Medicine Reminders</a>
+            </div>
+
+            <div class="footer-support">
+                <h3>Patient Support</h3>
+                <p>Email: support@healthcareplus.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Available: Monday - Saturday</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 HealthCare+. All Rights Reserved.</p>
+            <p>Your Health, Our Priority.</p>
+        </div>
+
+    </footer>
+
+
+<script src="../js/medicine-reminder.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- DOCTOR DASHBOARD NAVBAR -->
+
+<header class="doctor-dashboard-header">
+
+    <div class="doctor-dashboard-logo">
+        <h2>HealthCare<span>+</span></h2>
+        <p>DOCTOR PORTAL</p>
+    </div>
+
+    <nav class="doctor-dashboard-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="patients.html">My Patients</a>
+        <a href="prescriptions.html">Prescriptions</a>
+    </nav>
+
+    
+<div class="doctor-dashboard-profile">
+
+    <div class="doctor-online-status">
+        <span></span> Online
+    </div>
+
+    <div class="doctor-profile-avatar">👨‍⚕️</div>
+
+    <div class="doctor-profile-name">
+        <h4 id="logged-doctor-name">Doctor Name</h4>
+        <p id="logged-doctor-specialization">Specialization</p>
+    </div>
+
+    <button type="button" id="doctor-logout-btn">
+        Logout
+    </button>
+
+</div>
+
+
+        <div class="doctor-profile-avatar">👨‍⚕️</div>
+
+        <div class="doctor-profile-name">
+    <h4 id="logged-doctor-name">Doctor Name</h4>
+    <p id="logged-doctor-specialization">Specialization</p>
+</div>
+
+    </div>
+
+</header>
+
+<!-- DOCTOR WELCOME BANNER -->
+
+<section class="doctor-dashboard-hero">
+
+    <div class="doctor-hero-content">
+
+        <span class="doctor-hero-badge">
+            ✨ DOCTOR WORKSPACE
+        </span>
+
+        <h1>
+    Good Morning, <span id="logged-doctor-welcome-name">Doctor!</span> 👋
+</h1>
+
+        <p>
+            Welcome to your healthcare dashboard.
+            Here's an overview of your practice and today's activities.
+        </p>
+
+        <div class="doctor-hero-actions">
+
+            <a href="appointments.html" class="doctor-primary-btn">
+                📅 View Appointments →
+            </a>
+
+            <a href="patients.html" class="doctor-secondary-btn">
+                👥 Manage Patients
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="doctor-hero-illustration">
+        <div class="doctor-hero-circle">
+            🩺
+        </div>
+        <div class="doctor-hero-floating-card">
+            <span>💙</span>
+            <div>
+                <h4>Healthcare First</h4>
+                <p>Every Patient Matters</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- DOCTOR DASHBOARD STATISTICS -->
+
+<section class="doctor-stats-section">
+
+    <div class="doctor-section-heading">
+        <div>
+            <span class="doctor-section-label">OVERVIEW</span>
+            <h2>Your Practice at a Glance</h2>
+            <p>Track your daily healthcare activities.</p>
+        </div>
+    </div>
+
+    <div class="doctor-stats-grid">
+
+        <div class="doctor-stat-card stat-blue">
+            <div class="doctor-stat-top">
+                <span class="doctor-stat-icon">📅</span>
+                <span class="doctor-stat-trend">Today</span>
+            </div>
+            <h3>12</h3>
+            <p>Today's Appointments</p>
+            <small>Scheduled consultations</small>
+        </div>
+
+        <div class="doctor-stat-card stat-teal">
+            <div class="doctor-stat-top">
+                <span class="doctor-stat-icon">👥</span>
+                <span class="doctor-stat-trend">Overall</span>
+            </div>
+            <h3>248</h3>
+            <p>Total Patients</p>
+            <small>Registered patient records</small>
+        </div>
+
+        <div class="doctor-stat-card stat-purple">
+            <div class="doctor-stat-top">
+                <span class="doctor-stat-icon">✅</span>
+                <span class="doctor-stat-trend">Today</span>
+            </div>
+            <h3>08</h3>
+            <p>Completed Consultations</p>
+            <small>Successfully completed</small>
+        </div>
+
+        <div class="doctor-stat-card stat-orange">
+            <div class="doctor-stat-top">
+                <span class="doctor-stat-icon">⏳</span>
+                <span class="doctor-stat-trend">Remaining</span>
+            </div>
+            <h3>04</h3>
+            <p>Pending Appointments</p>
+            <small>Awaiting consultation</small>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TODAY'S APPOINTMENTS -->
+
+<section class="doctor-today-appointments">
+
+    <div class="doctor-section-heading">
+        <div>
+            <span class="doctor-section-label">DAILY SCHEDULE</span>
+            <h2>Today's Appointments 📅</h2>
+            <p>Manage your upcoming patient consultations.</p>
+        </div>
+
+        <a href="appointments.html" class="doctor-view-all-btn">
+            View All →
+        </a>
+    </div>
+
+    <div class="doctor-appointment-table">
+
+        <div class="doctor-appointment-row doctor-appointment-header">
+            <span>Patient</span>
+            <span>Time</span>
+            <span>Consultation</span>
+            <span>Status</span>
+        </div>
+
+        <div class="doctor-appointment-row">
+            <div class="doctor-patient-info">
+                <span class="patient-avatar">👨</span>
+                <div>
+                    <h4>Rahul Sharma</h4>
+                    <p>HC-PAT-1001</p>
+                </div>
+            </div>
+            <span>09:00 AM</span>
+            <span>Cardiology</span>
+            <span class="appointment-status status-completed">Completed</span>
+        </div>
+
+        <div class="doctor-appointment-row">
+            <div class="doctor-patient-info">
+                <span class="patient-avatar">👩</span>
+                <div>
+                    <h4>Priya Kumar</h4>
+                    <p>HC-PAT-1002</p>
+                </div>
+            </div>
+            <span>10:30 AM</span>
+            <span>Follow-up</span>
+            <span class="appointment-status status-pending">Upcoming</span>
+        </div>
+
+        <div class="doctor-appointment-row">
+            <div class="doctor-patient-info">
+                <span class="patient-avatar">👨</span>
+                <div>
+                    <h4>Arun Raj</h4>
+                    <p>HC-PAT-1003</p>
+                </div>
+            </div>
+            <span>11:30 AM</span>
+            <span>General Checkup</span>
+            <span class="appointment-status status-pending">Upcoming</span>
+        </div>
+
+        <div class="doctor-appointment-row">
+            <div class="doctor-patient-info">
+                <span class="patient-avatar">👩</span>
+                <div>
+                    <h4>Divya S</h4>
+                    <p>HC-PAT-1004</p>
+                </div>
+            </div>
+            <span>02:00 PM</span>
+            <span>Cardiology</span>
+            <span class="appointment-status status-pending">Upcoming</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DOCTOR QUICK ACTIONS -->
+
+<section class="doctor-quick-actions-section">
+
+    <div class="doctor-section-heading">
+        <div>
+            <span class="doctor-section-label">QUICK ACCESS</span>
+            <h2>Manage Your Practice ⚡</h2>
+            <p>Access your frequently used tools in one place.</p>
+        </div>
+    </div>
+
+    <div class="doctor-quick-actions-grid">
+
+        <a href="appointments.html" class="doctor-action-card">
+            <div class="doctor-action-icon action-blue">📅</div>
+            <h3>Appointments</h3>
+            <p>View and manage patient appointments.</p>
+            <span>Explore →</span>
+        </a>
+
+        <a href="patients.html" class="doctor-action-card">
+            <div class="doctor-action-icon action-teal">👥</div>
+            <h3>Patient Records</h3>
+            <p>Review patient profiles and medical details.</p>
+            <span>Explore →</span>
+        </a>
+
+        <a href="prescriptions.html" class="doctor-action-card">
+            <div class="doctor-action-icon action-purple">💊</div>
+            <h3>Prescriptions</h3>
+            <p>Create and manage prescription records.</p>
+            <span>Explore →</span>
+        </a>
+
+        <a href="patients.html" class="doctor-action-card">
+            <div class="doctor-action-icon action-orange">📋</div>
+            <h3>Medical History</h3>
+            <p>Review previous patient consultation details.</p>
+            <span>Explore →</span>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- RECENT PATIENT ACTIVITY -->
+
+<section class="doctor-recent-activity-section">
+
+    <div class="doctor-section-heading">
+        <div>
+            <span class="doctor-section-label">RECENT UPDATES</span>
+            <h2>Recent Patient Activity 🔔</h2>
+            <p>Stay updated with recent healthcare activities.</p>
+        </div>
+    </div>
+
+    <div class="doctor-activity-card">
+
+        <div class="doctor-activity-item">
+            <div class="activity-icon activity-green">✅</div>
+            <div class="activity-content">
+                <h4>Consultation Completed</h4>
+                <p>Rahul Sharma's consultation was marked completed.</p>
+                <small>Today · 09:45 AM</small>
+            </div>
+            <span class="activity-label">Completed</span>
+        </div>
+
+        <div class="doctor-activity-item">
+            <div class="activity-icon activity-blue">📅</div>
+            <div class="activity-content">
+                <h4>New Appointment Scheduled</h4>
+                <p>Priya Kumar booked a follow-up consultation.</p>
+                <small>Today · 10:00 AM</small>
+            </div>
+            <span class="activity-label">New</span>
+        </div>
+
+        <div class="doctor-activity-item">
+            <div class="activity-icon activity-purple">💊</div>
+            <div class="activity-content">
+                <h4>Prescription Updated</h4>
+                <p>A sample prescription record was updated.</p>
+                <small>Yesterday · 04:30 PM</small>
+            </div>
+            <span class="activity-label">Updated</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DOCTOR PERFORMANCE OVERVIEW -->
+
+<section class="doctor-performance-section">
+
+    <div class="doctor-section-heading">
+        <div>
+            <span class="doctor-section-label">PERFORMANCE</span>
+            <h2>Your Practice Overview 📊</h2>
+            <p>A quick look at your consultation activity.</p>
+        </div>
+    </div>
+
+    <div class="doctor-performance-grid">
+
+        <div class="doctor-performance-card">
+            <div class="performance-card-heading">
+                <span>Weekly Consultations</span>
+                <span>📈</span>
+            </div>
+
+            <h3>56</h3>
+            <p>Total consultations this week</p>
+
+            <div class="performance-progress">
+                <div style="width: 75%;"></div>
+            </div>
+
+            <small>75% of weekly target</small>
+        </div>
+
+        <div class="doctor-performance-card">
+            <div class="performance-card-heading">
+                <span>Patient Satisfaction</span>
+                <span>⭐</span>
+            </div>
+
+            <h3>4.8/5</h3>
+            <p>Sample patient feedback rating</p>
+
+            <div class="performance-stars">
+                ⭐ ⭐ ⭐ ⭐ ⭐
+            </div>
+
+            <small>Demonstration rating</small>
+        </div>
+
+        <div class="doctor-performance-card">
+            <div class="performance-card-heading">
+                <span>Completed Appointments</span>
+                <span>✅</span>
+            </div>
+
+            <h3>92%</h3>
+            <p>Sample completion percentage</p>
+
+            <div class="performance-progress">
+                <div style="width: 92%;"></div>
+            </div>
+
+            <small>Based on sample dashboard data</small>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DOCTOR DASHBOARD FOOTER -->
+
+<footer class="doctor-dashboard-footer">
+
+    <div class="doctor-footer-content">
+
+        <div class="doctor-footer-brand">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Your Health, Our Priority.</p>
+            <p>
+                Empowering healthcare professionals with
+                simple and modern digital healthcare tools.
+            </p>
+        </div>
+
+        <div class="doctor-footer-links">
+            <h3>Doctor Portal</h3>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="appointments.html">Appointments</a>
+            <a href="patients.html">Patient Records</a>
+            <a href="prescriptions.html">Prescriptions</a>
+        </div>
+
+        <div class="doctor-footer-support">
+            <h3>Professional Support</h3>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Monday - Saturday</p>
+        </div>
+
+    </div>
+
+    <div class="doctor-footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Designed for Better Healthcare.</p>
+    </div>
+
+</footer>
+
+
+<script src="../js/doctor-dashboard.js"></script>
+</body>
+
+</html>

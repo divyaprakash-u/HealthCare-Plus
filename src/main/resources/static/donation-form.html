@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthCare+ | Donation Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/donation-form.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header class="donation-header">
+    <h2><i class="fas fa-heartbeat"></i> HealthCare+</h2>
+    <a href="Donation-help.html">Back to Donation Support</a>
+</header>
+
+<main class="donation-form-container">
+
+    <div class="donation-form-heading">
+        <i class="fas fa-hand-holding-heart"></i>
+        <h1>Donation Details</h1>
+        <p>Your generosity can help someone receive better healthcare.</p>
+    </div>
+
+    <form id="donation-form">
+
+        <h3>Donor Information</h3>
+
+        <label for="donor-name">Donor Full Name</label>
+        <input type="text" id="donor-name" name="donorName"
+               placeholder="Enter your full name" required>
+
+        <label for="donor-email">Email Address</label>
+        <input type="email" id="donor-email" name="email"
+               placeholder="Enter your email" required>
+
+        <label for="donor-phone">Mobile Number</label>
+        <input type="tel" id="donor-phone" name="phone"
+               placeholder="Enter 10-digit mobile number"
+               pattern="[0-9]{10}" maxlength="10" required>
+
+        <label for="donation-amount">Donation Amount (₹)</label>
+        <input type="number" id="donation-amount" name="amount"
+               placeholder="Enter donation amount" min="1" required>
+
+        <h3>Patient & Hospital Information</h3>
+
+        <label for="hospital-name">Hospital Name</label>
+        <input type="text" id="hospital-name" name="hospital"
+               placeholder="Enter hospital name" required>
+
+
+        <label for="donation-purpose">Donation Purpose</label>
+        <select id="donation-purpose" name="purpose" required>
+            <option value="">Select donation purpose</option>
+            <option value="Medical Treatment">Medical Treatment</option>
+            <option value="Surgery">Surgery</option>
+            <option value="Medicines">Medicines</option>
+            <option value="Hospital Expenses">Hospital Expenses</option>
+            <option value="General Healthcare Support">General Healthcare Support</option>
+        </select>
+
+        <label for="donation-message">Additional Message</label>
+        <textarea id="donation-message" name="message"
+                  placeholder="Enter any additional information (optional)"
+                  rows="4"></textarea>
+
+        <button type="submit" id="donation-submit-btn">
+            <i class="fas fa-heart"></i> Submit Donation Details
+        </button>
+
+        <p class="donation-note">
+            <i class="fas fa-info-circle"></i>
+            This form currently collects details only. No payment will be processed.
+        </p>
+
+    </form>
+
+</main>
+
+<footer class="donation-footer">
+    © 2026 HealthCare+ | Your health, our priority.
+</footer>
+
+</body>
+</html>

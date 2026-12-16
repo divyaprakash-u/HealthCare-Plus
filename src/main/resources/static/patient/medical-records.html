@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medical Records | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+
+<body>
+
+    <!-- MEDICAL RECORDS NAVIGATION -->
+
+    <header class="dashboard-header">
+
+        <div class="logo">
+            <h2>HealthCare+</h2>
+        </div>
+
+        <nav class="dashboard-nav">
+
+            <a href="dashboard.html" >Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="my-appointments.html">Appointments</a>
+            <a href="medical-records.html" class="active">Medical Records</a>
+            <a href="medicine-reminder.html">Medicine Reminders</a>
+            <a href="emergency-access.html">Emergency Access</a>
+            <a href="healthcare-schemes.html">Healthcare Schemes</a>
+            <a href="profile.html">Profile</a>
+
+        </nav>
+
+    </header>
+
+    <!-- MEDICAL RECORDS HERO SECTION -->
+
+    <section class="medical-records-hero">
+
+        <h1>My Medical Records 🏥</h1>
+
+        <p>
+            Access and manage your medical reports, prescriptions,
+            laboratory results and healthcare history in one place.
+        </p>
+
+    </section>
+
+    <!-- MEDICAL RECORDS SUMMARY -->
+
+    <section class="medical-summary-section">
+
+        <div class="medical-summary-container">
+
+            <div class="medical-summary-card">
+                <h3>Total Medical Records</h3>
+                <h2 id="total-records">08</h2>
+                <p>Available health documents</p>
+            </div>
+
+            <div class="medical-summary-card">
+                <h3>Lab Reports</h3>
+                <h2 id="lab-reports-count">03</h2>
+                <p>Blood and laboratory tests</p>
+            </div>
+
+            <div class="medical-summary-card">
+                <h3>Prescriptions</h3>
+                <h2 id="prescriptions-count">03</h2>
+                <p>Doctor prescribed medicines</p>
+            </div>
+
+            <div class="medical-summary-card">
+                <h3>Imaging Reports</h3>
+                <h2 id="imaging-count">02</h2>
+                <p>X-ray and scan reports</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LABORATORY REPORTS SECTION -->
+
+    <section class="medical-records-section" id="lab-reports">
+
+        <div class="section-title">
+            <h2>Laboratory Reports 🧪</h2>
+            <p>View your blood tests and laboratory results.</p>
+        </div>
+
+        <div class="medical-records-list">
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">🩸</div>
+
+                <h3>Complete Blood Count (CBC)</h3>
+
+                <p><strong>Report ID:</strong> LAB001</p>
+                <p><strong>Date:</strong> 05 December 2026</p>
+                <p><strong>Hospital:</strong> City Care Hospital</p>
+                <p><strong>Doctor:</strong> Dr. Sarah Wilson</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Report
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">🔬</div>
+
+                <h3>Blood Sugar Test</h3>
+
+                <p><strong>Report ID:</strong> LAB002</p>
+                <p><strong>Date:</strong> 08 December 2026</p>
+                <p><strong>Hospital:</strong> City Care Hospital</p>
+                <p><strong>Doctor:</strong> Dr. John Smith</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Report
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">🧬</div>
+
+                <h3>Thyroid Function Test</h3>
+
+                <p><strong>Report ID:</strong> LAB003</p>
+                <p><strong>Date:</strong> 10 December 2026</p>
+                <p><strong>Hospital:</strong> Green Life Hospital</p>
+                <p><strong>Doctor:</strong> Dr. Sarah Wilson</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Report
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRESCRIPTIONS SECTION -->
+
+    <section class="medical-records-section" id="prescriptions">
+
+        <div class="section-title">
+            <h2>Prescriptions 💊</h2>
+            <p>View your doctor-prescribed medicines and instructions.</p>
+        </div>
+
+        <div class="medical-records-list">
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">💊</div>
+
+                <h3>General Fever Prescription</h3>
+
+                <p><strong>Prescription ID:</strong> PRE001</p>
+                <p><strong>Date:</strong> 02 December 2026</p>
+                <p><strong>Doctor:</strong> Dr. Sarah Wilson</p>
+                <p><strong>Hospital:</strong> City Care Hospital</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Prescription
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">💉</div>
+
+                <h3>Vitamin Supplement Prescription</h3>
+
+                <p><strong>Prescription ID:</strong> PRE002</p>
+                <p><strong>Date:</strong> 06 December 2026</p>
+                <p><strong>Doctor:</strong> Dr. John Smith</p>
+                <p><strong>Hospital:</strong> Green Life Hospital</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Prescription
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">🩺</div>
+
+                <h3>Follow-up Treatment Prescription</h3>
+
+                <p><strong>Prescription ID:</strong> PRE003</p>
+                <p><strong>Date:</strong> 11 December 2026</p>
+                <p><strong>Doctor:</strong> Dr. Michael Brown</p>
+                <p><strong>Hospital:</strong> City Care Hospital</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Prescription
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- IMAGING REPORTS SECTION -->
+
+    <section class="medical-records-section" id="imaging-reports">
+
+        <div class="section-title">
+            <h2>Imaging Reports 🩻</h2>
+            <p>Access your X-ray and medical scan reports.</p>
+        </div>
+
+        <div class="medical-records-list">
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">🩻</div>
+
+                <h3>Chest X-Ray Report</h3>
+
+                <p><strong>Report ID:</strong> IMG001</p>
+                <p><strong>Date:</strong> 04 December 2026</p>
+                <p><strong>Doctor:</strong> Dr. Michael Brown</p>
+                <p><strong>Hospital:</strong> City Care Hospital</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Report
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="medical-record-card">
+
+                <div class="record-icon">🧠</div>
+
+                <h3>Brain MRI Scan</h3>
+
+                <p><strong>Report ID:</strong> IMG002</p>
+                <p><strong>Date:</strong> 09 December 2026</p>
+                <p><strong>Doctor:</strong> Dr. Michael Brown</p>
+                <p><strong>Hospital:</strong> Green Life Hospital</p>
+
+                <span class="record-status available-status">
+                    Available
+                </span>
+
+                <div class="record-actions">
+                    <button type="button" class="view-record-btn">
+                        View Report
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MEDICAL RECORDS FOOTER -->
+
+    <footer class="dashboard-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>HealthCare+</h2>
+                <p>Your Health, Our Priority.</p>
+                <p>Making healthcare accessible, simple and convenient for everyone.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="find-doctors.html">Find Doctors</a>
+                <a href="book-appointment.html">Book Appointment</a>
+                <a href="my-appointments.html">My Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+            </div>
+
+            <div class="footer-support">
+                <h3>Patient Support</h3>
+                <p>Email: support@healthcareplus.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Available: Monday - Saturday</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 HealthCare+. All Rights Reserved.</p>
+            <p>Your Health, Our Priority.</p>
+        </div>
+
+    </footer>
+
+
+
+<script src="../js/medical-records.js"></script>
+</body>
+
+
+</html>

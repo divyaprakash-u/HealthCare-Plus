@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthCare+ | Choose Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login-portal.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- EXTRA LARGE ECG BACKGROUND -->
+
+    <div class="ecg-background" aria-hidden="true">
+
+        <svg viewBox="0 0 1440 700"
+             preserveAspectRatio="none">
+
+            <defs>
+
+                <filter id="ecgGlow">
+                    <feGaussianBlur stdDeviation="12" result="blur"/>
+                    <feMerge>
+                        <feMergeNode in="blur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+
+            </defs>
+
+            <!-- LEFT ECG LINE -->
+
+            <path
+                class="ecg-line"
+                d="M0 350
+                   L150 350
+                   L220 350
+                   L270 260
+                   L330 440
+                   L390 350
+                   L450 350
+                   L500 350
+                   L550 50
+                   L620 650
+                   L690 350"
+            />
+
+            <!-- EXTRA LARGE CENTER HEART -->
+
+            <path
+                class="heart-outline"
+                d="M720 570
+                   C640 490 440 360 440 190
+                   C440 20 650 5 720 180
+                   C790 5 1000 20 1000 190
+                   C1000 360 800 490 720 570 Z"
+            />
+
+            <!-- ECG PASSING THROUGH HEART -->
+
+            <path
+                class="ecg-line ecg-heart-pulse"
+                d="M690 350
+                   L730 350
+                   L765 210
+                   L810 490
+                   L860 100
+                   L900 350
+                   L1000 350"
+            />
+
+            <!-- RIGHT ECG LINE -->
+
+            <path
+                class="ecg-line"
+                d="M1000 350
+                   L1080 350
+                   L1130 260
+                   L1190 440
+                   L1250 350
+                   L1300 350
+                   L1350 50
+                   L1400 650
+                   L1440 350"
+            />
+
+        </svg>
+
+    </div>
+
+
+    <!-- MAIN HEADING -->
+
+    <h1>Welcome to HealthCare+</h1>
+
+    <p>Please select your login type</p>
+
+
+    <!-- LOGIN OPTIONS -->
+
+    <div class="login-options">
+
+        <!-- PATIENT LOGIN -->
+
+        <div class="login-card">
+
+            <h2>Patient Login</h2>
+
+            <p>
+                Access appointments and medical records.
+            </p>
+
+            <a href="patient/login.html">
+                Continue as Patient
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR LOGIN -->
+
+        <div class="login-card">
+
+            <h2>Doctor Login</h2>
+
+            <p>
+                Manage appointments and patient details.
+            </p>
+
+            <a href="doctor/login.html">
+                Continue as Doctor
+            </a>
+
+        </div>
+
+
+        <!-- ADMIN LOGIN -->
+
+        <div class="login-card">
+
+            <h2>Admin Login</h2>
+
+            <p>
+                Manage the healthcare system.
+            </p>
+
+            <a href="admin/login.html">
+                Continue as Admin
+            </a>
+
+        </div>
+
+    </div>
+
+
+<!-- DONATION SUPPORT SECTION -->
+<section class="donation-support-section">
+    <div class="donation-support-card">
+
+        <div class="donation-icon">
+            <i class="fas fa-hand-holding-heart"></i>
+        </div>
+
+        <div class="donation-content">
+            <span class="donation-tag">MAKE A DIFFERENCE</span>
+
+            <h2>Support Someone's Healthcare Journey</h2>
+
+            <p>
+                Your contribution can help patients who struggle
+                with medical expenses. Together, we can make
+                healthcare more accessible to everyone.
+            </p>
+
+            <a href="donation-help.html" class="donation-btn">
+    <i class="fas fa-heart"></i> Donate & Help Patients
+</a>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+
+</html>

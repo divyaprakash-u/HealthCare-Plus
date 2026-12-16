@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointments | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- DOCTOR APPOINTMENTS NAVBAR -->
+
+<header class="doctor-dashboard-header">
+
+    <div class="doctor-dashboard-logo">
+        <h2>HealthCare<span>+</span></h2>
+        <p>DOCTOR PORTAL</p>
+    </div>
+
+    <nav class="doctor-dashboard-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointments.html" class="active">Appointments</a>
+        <a href="patients.html">My Patients</a>
+        <a href="prescriptions.html">Prescriptions</a>
+    </nav>
+
+    <div class="doctor-dashboard-profile">
+        <div class="doctor-online-status">
+            <span></span> Online
+        </div>
+
+        <div class="doctor-profile-avatar">👨‍⚕️</div>
+
+        <div class="doctor-profile-name">
+    <h4 id="logged-doctor-name">Doctor Name</h4>
+    <p id="logged-doctor-specialization">Specialization</p>
+</div>
+    </div>
+
+</header>
+
+<!-- APPOINTMENTS PAGE HERO -->
+
+<section class="doctor-appointments-hero">
+
+    <div>
+        <span class="doctor-hero-badge">
+            📅 APPOINTMENT MANAGEMENT
+        </span>
+
+        <h1>Manage Your <span>Appointments</span></h1>
+
+        <p>
+            View your daily schedule, track patient visits,
+            and manage upcoming consultations in one place.
+        </p>
+    </div>
+
+    <div class="appointments-hero-icon">
+        📋
+    </div>
+
+</section>
+
+<!-- APPOINTMENT STATISTICS -->
+
+
+<!-- APPOINTMENT STATISTICS -->
+
+<section class="doctor-appointment-stats">
+
+    <div class="appointment-stat-card">
+        <div class="appointment-stat-icon">📅</div>
+        <h3 id="total-appointments-count">04</h3>
+        <p>Total Appointments Today</p>
+        <small>Scheduled for today</small>
+    </div>
+
+    <div class="appointment-stat-card">
+        <div class="appointment-stat-icon">⏳</div>
+        <h3 id="upcoming-appointments-count">02</h3>
+        <p>Upcoming Appointments</p>
+        <small>Waiting for consultation</small>
+    </div>
+
+    <div class="appointment-stat-card">
+        <div class="appointment-stat-icon">✅</div>
+        <h3 id="completed-appointments-count">01</h3>
+        <p>Completed Appointments</p>
+        <small>Consultations finished</small>
+    </div>
+
+    <div class="appointment-stat-card">
+        <div class="appointment-stat-icon">❌</div>
+        <h3 id="cancelled-appointments-count">01</h3>
+        <p>Cancelled Appointments</p>
+        <small>Sample cancellation count</small>
+    </div>
+
+</section>
+
+
+<!-- APPOINTMENT FILTERS -->
+
+<section class="doctor-appointment-management">
+
+    <div class="appointment-management-heading">
+        <div>
+            <span>APPOINTMENT SCHEDULE</span>
+            <h2>All Appointments</h2>
+            <p>Manage and review your patient appointments.</p>
+        </div>
+    </div>
+
+    <div class="appointment-filter-bar">
+
+        <div class="appointment-search-box">
+            <input
+                type="text"
+                id="appointment-search"
+                placeholder="🔍 Search patient name..."
+            >
+        </div>
+
+        <select id="appointment-status-filter">
+            <option value="all">All Appointments</option>
+            <option value="upcoming">Upcoming</option>
+            <option value="completed">Completed</option>
+            <option value="cancelled">Cancelled</option>
+        </select>
+
+        <input
+            type="date"
+            id="appointment-date-filter"
+        >
+
+    </div>
+
+</section>
+<!-- APPOINTMENTS TABLE -->
+
+<div class="doctor-appointments-table-wrapper">
+
+    
+<div class="appointments-table-heading">
+
+    
+<div>
+    <h3>Patient Appointment List</h3>
+    <span>Today's Schedule</span>
+
+    <p class="appointment-visible-count">
+        Showing <strong id="visible-appointment-count">4</strong> appointments
+    </p>
+</div>
+
+
+    
+<div class="appointment-heading-actions">
+
+    <button id="export-appointments-btn">
+        ↓ Export CSV
+    </button>
+
+    <button id="print-appointments-btn">
+        🖨 Print Appointments
+    </button>
+
+    <button id="reset-appointment-data">
+        ↻ Reset Demo Data
+    </button>
+
+</div>
+
+
+</div>
+
+
+    <div class="doctor-appointments-table">
+
+        <div class="doctor-appointments-table-header">
+            <span>Patient Details</span>
+            <span>Appointment ID</span>
+            <span>Date & Time</span>
+            <span>Reason</span>
+            <span>Status</span>
+            <span>Action</span>
+        </div>
+
+        <div class="no-appointments-message" id="no-appointments-message">
+
+            <div>📅</div>
+
+            <h3>No Appointments Found</h3>
+
+            <p>Try changing your search or filter criteria.</p>
+
+        </div>
+
+
+<!-- APPOINTMENT ROW 1 -->
+
+<div class="doctor-appointment-data-row" data-status="completed">
+
+    <div class="appointment-patient-details">
+        <div class="appointment-patient-avatar">👨</div>
+        <div>
+            <h4>Rahul Sharma</h4>
+            <p>HC-PAT-1001</p>
+        </div>
+    </div>
+
+    <span>APT-001</span>
+    <span>14 Dec 2026<br>09:00 AM</span>
+    <span>Cardiology</span>
+    <span class="appointment-status status-completed">Completed</span>
+    <div class="appointment-action-buttons">
+
+    <button class="appointment-view-btn">View</button>
+
+    <button class="appointment-update-btn">Update Status</button>
+
+</div>
+
+</div>
+
+<!-- APPOINTMENT ROW 2 -->
+
+<div class="doctor-appointment-data-row" data-status="upcoming">
+
+    <div class="appointment-patient-details">
+        <div class="appointment-patient-avatar">👩</div>
+        <div>
+            <h4>Priya Kumar</h4>
+            <p>HC-PAT-1002</p>
+        </div>
+    </div>
+
+    <span>APT-002</span>
+    <span>14 Dec 2026<br>10:30 AM</span>
+    <span>Follow-up</span>
+    <span class="appointment-status status-upcoming">Upcoming</span>
+    <div class="appointment-action-buttons">
+
+    <button class="appointment-view-btn">View</button>
+
+    <button class="appointment-update-btn">Update Status</button>
+
+</div>
+
+</div>
+
+<!-- APPOINTMENT ROW 3 -->
+
+<div class="doctor-appointment-data-row" data-status="upcoming">
+
+    <div class="appointment-patient-details">
+        <div class="appointment-patient-avatar">👨</div>
+        <div>
+            <h4>Arun Raj</h4>
+            <p>HC-PAT-1003</p>
+        </div>
+    </div>
+
+    <span>APT-003</span>
+    <span>14 Dec 2026<br>11:30 AM</span>
+    <span>General Checkup</span>
+    <span class="appointment-status status-upcoming">Upcoming</span>
+    <div class="appointment-action-buttons">
+
+    <button class="appointment-view-btn">View</button>
+
+    <button class="appointment-update-btn">Update Status</button>
+
+</div>
+
+</div>
+
+<!-- APPOINTMENT ROW 4 -->
+
+<div class="doctor-appointment-data-row" data-status="cancelled">
+
+    <div class="appointment-patient-details">
+        <div class="appointment-patient-avatar">👩</div>
+        <div>
+            <h4>Divya S</h4>
+            <p>HC-PAT-1004</p>
+        </div>
+    </div>
+
+    <span>APT-004</span>
+    <span>14 Dec 2026<br>02:00 PM</span>
+    <span>Cardiology</span>
+    <span class="appointment-status status-cancelled">Cancelled</span>
+    <div class="appointment-action-buttons">
+
+    <button class="appointment-view-btn">View</button>
+
+    <button class="appointment-update-btn">Update Status</button>
+
+</div>
+
+</div>
+
+
+    </div>
+
+</div>
+
+<!-- APPOINTMENT DETAILS MODAL -->
+
+<div class="appointment-modal" id="appointment-modal">
+
+    <div class="appointment-modal-content">
+
+        <button class="appointment-modal-close"
+                id="close-appointment-modal">
+            &times;
+        </button>
+
+        <h2>Appointment Details</h2>
+
+        <p class="appointment-modal-subtitle">
+            Patient appointment information
+        </p>
+
+        <div class="appointment-modal-details">
+
+            <p><strong>Patient Name:</strong>
+                <span id="modal-appointment-patient"></span>
+            </p>
+
+            <p><strong>Patient ID:</strong>
+                <span id="modal-appointment-patient-id"></span>
+            </p>
+
+            <p><strong>Appointment ID:</strong>
+                <span id="modal-appointment-id"></span>
+            </p>
+
+            <p><strong>Date & Time:</strong>
+                <span id="modal-appointment-date"></span>
+            </p>
+
+            <p><strong>Reason:</strong>
+                <span id="modal-appointment-reason"></span>
+            </p>
+
+            <p><strong>Status:</strong>
+                <span id="modal-appointment-status"></span>
+            </p>
+
+        </div>
+
+        <p class="appointment-demo-note">
+            Demo information only — fictional appointment record.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- UPDATE APPOINTMENT STATUS MODAL -->
+
+<div class="appointment-modal" id="update-status-modal">
+
+    <div class="appointment-modal-content">
+
+        <button class="appointment-modal-close"
+                id="close-update-status-modal">
+            &times;
+        </button>
+
+        <h2>Update Appointment Status</h2>
+
+        <p class="appointment-modal-subtitle">
+            Change the selected appointment status.
+        </p>
+
+        <div class="appointment-status-form">
+
+            <p>
+                <strong>Patient:</strong>
+                <span id="update-status-patient"></span>
+            </p>
+
+            <p>
+                <strong>Appointment ID:</strong>
+                <span id="update-status-appointment-id"></span>
+            </p>
+
+            <label for="new-appointment-status">
+                Select New Status
+            </label>
+
+            <select id="new-appointment-status">
+
+                <option value="upcoming">Upcoming</option>
+
+                <option value="completed">Completed</option>
+
+                <option value="cancelled">Cancelled</option>
+
+            </select>
+
+            <button id="save-appointment-status">
+                Save Status
+            </button>
+
+        </div>
+
+        <p class="appointment-demo-note">
+            Demo only — changes are temporary and reset on refresh.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+
+<!-- DOCTOR APPOINTMENTS FOOTER -->
+
+<footer class="doctor-dashboard-footer">
+
+    <div class="doctor-footer-content">
+
+        <div class="doctor-footer-brand">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Your Health, Our Priority.</p>
+            <p>
+                Empowering healthcare professionals with
+                simple and modern digital healthcare tools.
+            </p>
+        </div>
+
+        <div class="doctor-footer-links">
+            <h3>Doctor Portal</h3>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="appointments.html">Appointments</a>
+            <a href="patients.html">Patient Records</a>
+            <a href="prescriptions.html">Prescriptions</a>
+        </div>
+
+        <div class="doctor-footer-support">
+            <h3>Professional Support</h3>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Monday - Saturday</p>
+        </div>
+
+    </div>
+
+    <div class="doctor-footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Designed for Better Healthcare.</p>
+    </div>
+
+</footer>
+
+<script src="../js/doctor-appointments.js"></script>
+<script src="../js/doctor-dashboard.js"></script>
+</body>
+
+</html>

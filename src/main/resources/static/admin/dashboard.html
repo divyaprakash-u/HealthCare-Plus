@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- ADMIN DASHBOARD HEADER -->
+
+    <header class="admin-dashboard-header">
+
+        <div class="admin-dashboard-logo">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Administration Portal</p>
+        </div>
+
+        <nav class="admin-dashboard-nav">
+
+            <a href="dashboard.html" class="active">Dashboard</a>
+
+            <a href="manage-patients.html">Manage Patients</a>
+
+            <a href="manage-doctors.html">Manage Doctors</a>
+
+            <a href="manage-hospitals.html">Manage Hospitals</a>
+
+            <a href="manage-appointments.html">Manage Appointments</a>
+
+        </nav>
+
+        <div class="admin-dashboard-profile">
+
+    <div class="admin-profile-icon">A</div>
+
+    <div>
+        <h4>Administrator</h4>
+        <span>System Admin</span>
+    </div>
+
+    <button type="button" id="admin-logout-btn" class="admin-logout-btn">
+    Logout
+</button>
+
+</div>
+
+    </header>
+
+    <!-- DASHBOARD CONTENT -->
+
+    
+<main class="admin-dashboard-main">
+
+    <!-- ADMIN WELCOME BANNER -->
+
+    <section class="admin-dashboard-hero">
+
+        <div>
+            <span class="admin-hero-badge">
+                Administration Overview
+            </span>
+
+            <h1>Welcome Back, Administrator!</h1>
+
+            <p>
+                Monitor healthcare operations, manage users and
+                oversee appointments from your centralized dashboard.
+            </p>
+        </div>
+
+        <div class="admin-hero-icon">
+            🏥
+        </div>
+
+    </section>
+
+<!-- ADMIN STATISTICS -->
+
+<section class="admin-dashboard-stats">
+
+    <div class="admin-stat-card">
+
+        <div class="admin-stat-icon">👥</div>
+
+        <div>
+            <h3 id="admin-total-patients">248</h3>
+            <p>Total Patients</p>
+            <span>Registered patients</span>
+        </div>
+
+    </div>
+
+    <div class="admin-stat-card">
+
+        <div class="admin-stat-icon">👨‍⚕️</div>
+
+        <div>
+            <h3 id="admin-total-doctors">32</h3>
+            <p>Total Doctors</p>
+            <span>Registered doctors</span>
+        </div>
+
+    </div>
+
+    <div class="admin-stat-card">
+
+        <div class="admin-stat-icon">📅</div>
+
+        <div>
+            <h3 id="admin-total-appointments">156</h3>
+            <p>Total Appointments</p>
+            <span>Sample appointment records</span>
+        </div>
+
+    </div>
+
+    <div class="admin-stat-card">
+
+        <div class="admin-stat-icon">⏳</div>
+
+        <div>
+            <h3 id="admin-pending-appointments">18</h3>
+            <p>Pending Appointments</p>
+            <span>Awaiting review</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADMIN QUICK MANAGEMENT -->
+
+<section class="admin-quick-management">
+
+    <div class="admin-section-heading">
+
+        <div>
+            <h2>Quick Management</h2>
+            <p>Access and manage healthcare platform records.</p>
+        </div>
+
+    </div>
+
+    <div class="admin-management-grid">
+
+        <a href="manage-patients.html" class="admin-management-card">
+
+            <div class="admin-management-icon">👥</div>
+
+            <h3>Manage Patients</h3>
+
+            <p>View and manage registered patient information.</p>
+
+            <span>Manage Patients →</span>
+
+        </a>
+
+        <a href="manage-doctors.html" class="admin-management-card">
+
+            <div class="admin-management-icon">👨‍⚕️</div>
+
+            <h3>Manage Doctors</h3>
+
+            <p>Review doctor profiles and professional details.</p>
+
+            <span>Manage Doctors →</span>
+
+        </a>
+
+        <a href="manage-appointments.html" class="admin-management-card">
+
+            <div class="admin-management-icon">📅</div>
+
+            <h3>Manage Appointments</h3>
+
+            <p>Monitor patient appointments and their statuses.</p>
+
+            <span>Manage Appointments →</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- RECENT ADMIN ACTIVITY -->
+
+<section class="admin-recent-activity">
+
+    <div class="admin-section-heading">
+
+        <div>
+            <h2>Recent Platform Activity</h2>
+            <p>Sample activities across the healthcare platform.</p>
+        </div>
+
+        <span class="admin-activity-label">Demo Data</span>
+
+    </div>
+
+    <div class="admin-activity-list">
+
+        <div class="admin-activity-item">
+
+            <div class="admin-activity-icon">👤</div>
+
+            <div class="admin-activity-details">
+                <h4>New Patient Registered</h4>
+                <p>Rahul Sharma joined the platform.</p>
+            </div>
+
+            <span>Today</span>
+
+        </div>
+
+        <div class="admin-activity-item">
+
+            <div class="admin-activity-icon">👨‍⚕️</div>
+
+            <div class="admin-activity-details">
+                <h4>Doctor Profile Added</h4>
+                <p>Dr. Priya Sharma profile was added.</p>
+            </div>
+
+            <span>Today</span>
+
+        </div>
+
+        <div class="admin-activity-item">
+
+            <div class="admin-activity-icon">📅</div>
+
+            <div class="admin-activity-details">
+                <h4>Appointment Booked</h4>
+                <p>A new appointment was recorded.</p>
+            </div>
+
+            <span>Yesterday</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ADMIN DASHBOARD FOOTER -->
+
+<footer class="admin-dashboard-footer">
+
+    <div class="admin-footer-content">
+
+        <div>
+            <h2>HealthCare<span>+</span></h2>
+            <p>Your Health, Our Priority.</p>
+        </div>
+
+        <div>
+            <h4>Administration Portal</h4>
+            <p>Dashboard</p>
+            <p>Patient Management</p>
+            <p>Doctor Management</p>
+        </div>
+
+        <div>
+            <h4>Support</h4>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+        </div>
+
+    </div>
+
+    <div class="admin-footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Designed for Better Healthcare.</p>
+    </div>
+
+</footer>
+
+
+</main>
+
+<script src="../js/admin-dashboard.js"></script>
+</body>
+
+</html>

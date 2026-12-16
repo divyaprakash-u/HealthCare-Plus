@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Dashboard | Healthcare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Patient Dashboard -->
+
+<body>
+
+    <!-- PATIENT DASHBOARD NAVBAR -->
+
+    <header class="dashboard-header">
+
+        <div class="dashboard-logo">
+            <h2>HealthCare+</h2>
+        </div>
+
+        <nav class="dashboard-nav">
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="my-appointments.html">Appointments</a>
+            <a href="medical-records.html">Medical Records</a>
+            <a href="medicine-reminder.html">Medicine Reminders</a>
+            <a href="emergency-access.html">Emergency Access</a>
+            <a href="healthcare-schemes.html">Healthcare Schemes</a>
+            <a href="#financial-assistance">Financial Assistance</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="dashboard-profile">
+            <span>Welcome, Patient</span>
+            <button type="button" class="logout-btn" id="patient-logout-btn">
+    Logout
+</button>
+        </div>
+
+    </header>
+
+    <!-- DASHBOARD CONTENT WILL BE ADDED HERE -->
+
+<!-- DASHBOARD MAIN CONTENT -->
+
+<main class="dashboard-main">
+
+    <!-- WELCOME SECTION -->
+
+    <section class="dashboard-welcome">
+
+        <div class="welcome-text">
+            <h1>Good Morning, Patient! 👋</h1>
+
+            <p>
+                Welcome to your personal healthcare dashboard.
+                Manage your appointments, medical records and health activities
+                in one place.
+            </p>
+
+            <a href="#appointments" class="welcome-btn">
+                View Appointments
+            </a>
+        </div>
+
+        <div class="welcome-image">
+            <img
+                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600"
+                alt="Doctor providing healthcare">
+        </div>
+
+    </section>
+
+<!-- DASHBOARD SUMMARY CARDS -->
+
+<section class="dashboard-summary">
+
+    <div class="summary-card">
+        <div class="summary-icon">📅</div>
+        <h3>Appointments</h3>
+        <h2>02</h2>
+        <p>Upcoming appointments</p>
+    </div>
+
+    <div class="summary-card">
+        <div class="summary-icon">📁</div>
+        <h3>Medical Records</h3>
+        <h2>05</h2>
+        <p>Available medical records</p>
+    </div>
+
+    <div class="summary-card">
+        <div class="summary-icon">💊</div>
+        <h3>Medicine Reminders</h3>
+        <h2 id="reminder-count">03</h2>
+        <p>Active reminders</p>
+    </div>
+
+    <div class="summary-card">
+        <div class="summary-icon">❤️</div>
+        <h3>Health Activities</h3>
+        <h2>08</h2>
+        <p>Tracked health activities</p>
+    </div>
+
+</section>
+
+
+<!-- APPOINTMENT SECTION -->
+<section class="dashboard-section" id="appointments">
+
+    <div class="section-title">
+        <h2>My Appointments</h2>
+        <p>Manage your upcoming doctor appointments.</p>
+    </div>
+
+    <div class="appointment-container">
+
+        <p id="appointments-loading">
+            Loading your appointments...
+        </p>
+
+    </div>
+
+    <a href="book-appointment.html" class="book-appointment-btn">
+        + Book New Appointment
+    </a>
+
+</section>
+
+<!-- BOOK APPOINTMENT FORM -->
+
+<section class="dashboard-section" id="booking-form" style="display: none;">
+
+    <div class="section-title">
+        <h2>Book New Appointment 📅</h2>
+        <p>Fill in the details to request an appointment.</p>
+    </div>
+
+    <form id="appointment-booking-form">
+
+        <div class="form-group">
+            <label>Patient Name</label>
+            <input type="text" id="patient-name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Select Doctor</label>
+            <select id="doctor-select" required>
+                <option value="">Choose a doctor</option>
+                <option value="Dr. John Smith">Dr. John Smith - Cardiologist</option>
+                <option value="Dr. Sarah Wilson">Dr. Sarah Wilson - General Physician</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Appointment Date</label>
+            <input type="date" id="appointment-date" required>
+        </div>
+
+        <div class="form-group">
+            <label>Preferred Time</label>
+            <input type="time" id="appointment-time" required>
+        </div>
+
+        <button type="submit" class="appointment-btn">
+            Submit Appointment
+        </button>
+
+    </form>
+
+</section>
+<!-- DIGITAL MEDICAL RECORDS SECTION -->
+
+<section class="dashboard-section" id="medical-records">
+
+    <div class="section-title">
+        <h2>My Medical Records</h2>
+        <p>Access and manage your health documents securely.</p>
+    </div>
+
+    <div class="records-container">
+
+        <div class="record-card">
+
+            <div class="record-icon">📄</div>
+
+            <div class="record-details">
+                <h3>Blood Test Report</h3>
+                <p>Laboratory Report</p>
+                <span>Uploaded: 10 December 2026</span>
+            </div>
+
+            <button type="button" class="record-btn">
+                View Report
+            </button>
+
+        </div>
+
+        <div class="record-card">
+
+            <div class="record-icon">💊</div>
+
+            <div class="record-details">
+                <h3>Doctor Prescription</h3>
+                <p>Prescription Document</p>
+                <span>Uploaded: 08 December 2026</span>
+            </div>
+
+            <button type="button" class="record-btn">
+                View Prescription
+            </button>
+
+        </div>
+
+        <div class="record-card">
+
+            <div class="record-icon">🩻</div>
+
+            <div class="record-details">
+                <h3>X-Ray Report</h3>
+                <p>Radiology Report</p>
+                <span>Uploaded: 02 December 2026</span>
+            </div>
+
+            <button type="button" class="record-btn">
+                View Report
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MEDICINE REMINDER SECTION -->
+
+<section class="dashboard-section" id="reminders">
+
+    <div class="section-title">
+        <h2>Medicine Reminders 💊</h2>
+        <p>Stay on track with your prescribed medications.</p>
+    </div>
+
+    <div class="reminder-container">
+
+        <div class="reminder-card">
+
+            <div class="reminder-icon">💊</div>
+
+            <div class="reminder-details">
+                <h3>Paracetamol</h3>
+                <p>Dosage: 500 mg</p>
+                <span>⏰ 08:00 AM</span>
+            </div>
+
+            <span class="reminder-status taken">
+                Taken
+            </span>
+            <div class="reminder-actions">
+    <button class="reminder-action-btn" type="button" disabled>
+        Completed
+    </button>
+</div>
+
+        </div>
+
+        <div class="reminder-card">
+
+            <div class="reminder-icon">💊</div>
+
+            <div class="reminder-details">
+                <h3>Vitamin D</h3>
+                <p>Dosage: 1000 IU</p>
+                <span>⏰ 01:00 PM</span>
+            </div>
+
+            <div class="reminder-actions">
+    <span class="reminder-status pending">
+        Pending
+    </span>
+
+    <button class="reminder-action-btn" type="button">
+        Mark as Taken
+    </button>
+</div>
+
+        </div>
+
+        <div class="reminder-card">
+
+            <div class="reminder-icon">💊</div>
+
+            <div class="reminder-details">
+                <h3>Calcium Tablet</h3>
+                <p>Dosage: 500 mg</p>
+                <span>⏰ 08:00 PM</span>
+            </div>
+
+            <div class="reminder-actions">
+    <span class="reminder-status missed">
+        Missed
+    </span>
+
+    <button class="reminder-action-btn" type="button">
+        Mark as Taken
+    </button>
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EMERGENCY MEDICAL SUMMARY SECTION -->
+
+<section class="dashboard-section" id="emergency">
+
+    <div class="section-title">
+        <h2>Emergency Medical Summary 🚨</h2>
+        <p>Keep your essential medical information accessible during emergencies.</p>
+    </div>
+
+    <div class="emergency-container">
+
+        <div class="emergency-info">
+
+            <h3>Your Emergency Health Information</h3>
+            
+
+
+
+
+
+            <div class="emergency-detail">
+                <strong>Blood Group:</strong>
+                <span>O+</span>
+            </div>
+
+            <div class="emergency-detail">
+                <strong>Allergies:</strong>
+                <span>Penicillin</span>
+            </div>
+
+            <div class="emergency-detail">
+                <strong>Current Medication:</strong>
+                <span>As prescribed</span>
+            </div>
+
+            <div class="emergency-detail">
+                <strong>Emergency Contact:</strong>
+                <span>9876543210</span>
+            </div>
+
+        </div>
+
+        <div class="emergency-qr">
+
+            <div class="qr-placeholder" id="patient-qr-code">
+    <p>Generating Patient QR Code...</p>
+</div>
+
+            <h3>Emergency QR Code</h3>
+
+            <p>
+                Scan this code to access the patient's
+                authorized emergency medical summary.
+            </p>
+
+            <button type="button" class="qr-btn" id="view-emergency-qr">
+    View Emergency QR
+</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GOVERNMENT HEALTHCARE SCHEMES SECTION -->
+
+<section class="dashboard-section" id="schemes">
+
+    <div class="section-title">
+        <h2>Government Healthcare Schemes 🏥</h2>
+        <p>Discover healthcare benefits and financial assistance schemes.</p>
+    </div>
+
+    <div class="scheme-container">
+
+        <div class="scheme-card">
+
+            <div class="scheme-icon">🇮🇳</div>
+
+            <h3>Ayushman Bharat - PMJAY</h3>
+
+            <p>
+                Explore eligible health coverage benefits
+                under the government healthcare scheme.
+            </p>
+
+            <span class="scheme-status">
+                Eligibility Check Available
+            </span>
+
+            <button type="button" class="scheme-btn" id="pmjay-btn">
+                Check Eligibility
+            </button>
+
+        </div>
+
+        <div class="scheme-card">
+
+            <div class="scheme-icon">❤️</div>
+
+            <h3>Chief Minister's Health Insurance</h3>
+
+            <p>
+                Explore applicable state healthcare
+                insurance and treatment assistance benefits.
+            </p>
+
+            <span class="scheme-status">
+                Eligibility Check Available
+            </span>
+
+            <button type="button" class="scheme-btn" id="cm-insurance-btn">
+                Check Eligibility
+            </button>
+
+        </div>
+
+        <div class="scheme-card">
+
+            <div class="scheme-icon">💙</div>
+
+            <h3>Other Healthcare Benefits</h3>
+
+            <p>
+                Discover other government-supported
+                healthcare benefits and assistance programs.
+            </p>
+
+            <span class="scheme-status">
+                Explore Benefits
+            </span>
+
+            <button type="button" class="scheme-btn" id="other-schemes-btn">
+                Explore Schemes
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HOSPITAL AND TREATMENT COST COMPARISON -->
+
+
+<!-- DYNAMIC HOSPITAL FINDER -->
+
+<section class="dashboard-section" id="cost-comparison">
+
+    <div class="section-title">
+        <h2>Find Affordable Hospitals 🏥</h2>
+        <p>Search and compare hospitals based on location and consultation fees.</p>
+    </div>
+
+    <!-- HOSPITAL SEARCH -->
+
+    <div class="hospital-search-container">
+
+        <input
+            type="text"
+            id="hospital-search"
+            placeholder="Search hospital by name..."
+        >
+
+        <input
+            type="text"
+            id="hospital-city-filter"
+            placeholder="Enter city..."
+        >
+
+<select id="hospital-fee-sort">
+    <option value="">Sort by Consultation Fee</option>
+    <option value="low-to-high">Lowest Fee First</option>
+    <option value="high-to-low">Highest Fee First</option>
+</select>
+
+
+        <button type="button" id="search-hospital-btn">
+            Search Hospitals
+        </button>
+
+    </div>
+
+    <!-- HOSPITAL RESULTS -->
+
+    <div class="comparison-container" id="hospital-container">
+
+        <p id="hospital-loading">
+            Loading hospitals...
+        </p>
+
+    </div>
+
+<!-- HOSPITAL SERVICE COST RESULTS -->
+
+<div id="hospital-service-results" class="hospital-service-results">
+
+</div>
+
+<button type="button" id="compare-treatment-costs" class="comparison-btn">
+    Compare Treatment Costs Across Hospitals
+</button>
+
+
+
+</section>
+
+<!-- MEDICAL DONATION AND FINANCIAL ASSISTANCE -->
+
+<section class="dashboard-section" id="financial-assistance">
+
+    <div class="section-title">
+        <h2>Medical Donation & Financial Assistance ❤️</h2>
+        <p>Find financial support and help patients in need.</p>
+    </div>
+
+    <div class="assistance-container">
+
+        <div class="assistance-card">
+
+            <div class="assistance-icon">🤝</div>
+
+            <h3>Request Financial Assistance</h3>
+
+            <p>
+                Patients facing financial difficulties can
+                explore support for medical treatment expenses.
+            </p>
+
+            <button type="button" class="assistance-btn" id="request-assistance-btn">
+                Request Assistance
+            </button>
+
+        </div>
+
+        <div class="assistance-card">
+
+            <div class="assistance-icon">💝</div>
+
+            <h3>Medical Donation</h3>
+
+            <p>
+                Support patients who need financial help
+                for their medical treatment.
+            </p>
+
+            <button type="button" class="assistance-btn" id="medical-donation-btn">
+                Explore Donations
+            </button>
+
+        </div>
+
+        <div class="assistance-card">
+
+            <div class="assistance-icon">📋</div>
+
+            <h3>My Assistance Requests</h3>
+
+            <p>
+                View your submitted financial assistance
+                requests and their application status.
+            </p>
+
+            <button type="button" class="assistance-btn" id="my-requests-btn">
+                View Requests
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+</main>
+
+
+<!-- PATIENT DASHBOARD FOOTER -->
+
+<footer class="dashboard-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>HealthCare+</h2>
+            <p>
+                Your health, our priority.
+                Making healthcare accessible, affordable and simple.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#appointments">Appointments</a>
+            <a href="#medical-records">Medical Records</a>
+            <a href="medicine-reminder.html">Medicine Reminders</a>
+        </div>
+
+        <div class="footer-support">
+            <h3>Support</h3>
+            <a href="../index.html#contact">Contact Us</a>
+            <a href="../index.html">Home</a>
+            <a href="#" id="patient-logout-btn">Logout</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

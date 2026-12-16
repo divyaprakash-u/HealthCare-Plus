@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Find Doctors | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- FIND DOCTORS PAGE -->
+     <!-- NAVIGATION BAR -->
+
+<header class="dashboard-header">
+
+    <div class="logo">
+        <h2>HealthCare+</h2>
+    </div>
+
+    <nav class="dashboard-nav">
+        <a href="dashboard.html" >Dashboard</a>
+            <a href="my-appointments.html">Appointments</a>
+            <a href="medical-records.html">Medical Records</a>
+            <a href="medicine-reminder.html">Medicine Reminders</a>
+            <a href="emergency-access.html">Emergency Access</a>
+            <a href="healthcare-schemes.html">Healthcare Schemes</a>
+            <a href="#financial-assistance">Financial Assistance</a>
+            <a href="profile.html">Profile</a>
+    </nav>
+
+</header>
+
+    <!-- PAGE TITLE SECTION -->
+
+<section class="doctors-hero">
+
+    <h1>Find the Right Doctor for Your Health</h1>
+
+    <p>
+        Discover experienced doctors and choose the right specialist
+        for your healthcare needs.
+    </p>
+
+</section>
+<!-- DOCTOR SEARCH SECTION -->
+
+<section class="doctor-search-section">
+
+    <div class="doctor-search-container">
+
+        <input
+            type="text"
+            id="doctor-search"
+            placeholder="Search doctor by name..."
+        >
+
+        <select id="specialization-filter">
+            <option value="">All Specializations</option>
+            <option value="Cardiologist">Cardiologist</option>
+            <option value="Dermatologist">Dermatologist</option>
+            <option value="Neurologist">Neurologist</option>
+            <option value="Pediatrician">Pediatrician</option>
+            <option value="General Physician">General Physician</option>
+            <option value="Orthopedic">Orthopedic</option>
+        </select>
+
+        <button type="button" id="search-doctor-btn">
+            Search Doctors
+        </button>
+
+    </div>
+
+</section>
+<!-- AVAILABLE DOCTORS SECTION -->
+
+<section class="available-doctors">
+
+    <div class="section-title">
+        <h2>Available Doctors 👨‍⚕️</h2>
+        <p>Choose a specialist for your healthcare needs.</p>
+    </div>
+
+
+
+    <div class="doctor-container" id="doctor-container">
+
+    <!-- Doctor cards will be loaded dynamically from the database -->
+
+</div>
+
+</section>
+<script src="../js/find-doctors.js"></script>
+</body>
+
+</html>

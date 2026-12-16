@@ -1,0 +1,260 @@
+
+/* =====================================
+   DONATION HELP PAGE
+===================================== */
+
+.donation-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.donation-navbar h2 {
+    color: #176b87;
+    font-size: 26px;
+    margin: 0;
+}
+
+.donation-navbar h2 span {
+    color: #159b82;
+}
+
+.donation-navbar a {
+    color: #176b87;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HERO SECTION */
+
+.donation-hero {
+    min-height: 390px;
+    padding: 65px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #e8f7ff, #e5f8f3);
+}
+
+.donation-hero-content {
+    max-width: 650px;
+}
+
+.donation-label {
+    color: #159b82;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.donation-hero h1 {
+    color: #173b55;
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.donation-hero p {
+    color: #607887;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.donation-main-btn {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #159b82;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.donation-main-btn:hover {
+    background: #107b68;
+    transform: translateY(-3px);
+}
+
+.donation-hero-icon {
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 50%;
+    color: #159b82;
+    font-size: 100px;
+    box-shadow: 0 12px 35px rgba(20, 100, 130, 0.10);
+}
+
+/* WHY DONATE */
+
+.why-donate-section {
+    padding: 65px 8%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.why-donate-section h2,
+.donation-options-section h2 {
+    color: #173b55;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #718797;
+    margin-bottom: 38px;
+}
+
+.donation-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.benefit-card {
+    padding: 30px 22px;
+    background: #f5fbfd;
+    border: 1px solid #e1f0f5;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(20, 100, 130, 0.10);
+}
+
+.benefit-card i {
+    font-size: 36px;
+    color: #159b82;
+    margin-bottom: 18px;
+}
+
+.benefit-card h3 {
+    color: #24516b;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: #718797;
+    line-height: 1.7;
+}
+
+/* DONATION OPTIONS */
+
+.donation-options-section {
+    padding: 65px 8%;
+    text-align: center;
+    background: #f0f8fc;
+}
+
+.donation-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: 35px auto 0;
+}
+
+.donation-option-card {
+    padding: 35px 25px;
+    background: #ffffff;
+    border: 1px solid #dceef4;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(20, 100, 130, 0.06);
+}
+
+.donation-option-card i {
+    color: #159b82;
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.donation-option-card h3 {
+    color: #24516b;
+    margin-bottom: 14px;
+}
+
+.donation-option-card p {
+    color: #718797;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.donation-option-card a {
+    display: inline-block;
+    padding: 11px 20px;
+    background: #159b82;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.donation-option-card a:hover {
+    background: #107b68;
+}
+
+/* FOOTER */
+
+.donation-footer {
+    padding: 30px 20px;
+    text-align: center;
+    background: #173b55;
+    color: #ffffff;
+}
+
+.donation-footer h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.donation-footer p {
+    font-size: 14px;
+    color: #d4e6ef;
+    margin: 7px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .donation-hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .donation-hero h1 {
+        font-size: 32px;
+    }
+
+    .donation-hero-icon {
+        width: 150px;
+        height: 150px;
+        font-size: 65px;
+    }
+
+    .donation-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .donation-options {
+        grid-template-columns: 1fr;
+    }
+
+    .donation-navbar {
+        padding: 16px 5%;
+    }
+}

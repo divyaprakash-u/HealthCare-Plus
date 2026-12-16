@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Hospitals | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- ADMIN HEADER -->
+
+    <header class="admin-dashboard-header">
+
+        <div class="admin-dashboard-logo">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Administration Portal</p>
+        </div>
+
+        <nav class="admin-dashboard-nav">
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="manage-patients.html">Manage Patients</a>
+
+            <a href="manage-doctors.html">Manage Doctors</a>
+
+            <a href="manage-hospitals.html" class="active">Manage Hospitals</a>
+
+            <a href="manage-appointments.html" >
+                Manage Appointments
+            </a>
+        </nav>
+
+        <div class="admin-dashboard-profile">
+            <div class="admin-profile-icon">A</div>
+
+            <div>
+                <h4>Administrator</h4>
+                <span>System Admin</span>
+            </div>
+
+            <a href="login.html" class="admin-logout-btn">Logout</a>
+        </div>
+
+    </header>
+
+    <!-- HOSPITAL MANAGEMENT PAGE -->
+
+    <main class="admin-dashboard-main">
+
+        <section class="admin-dashboard-hero">
+
+            <div>
+                <span>Hospital Administration</span>
+
+                <h1>Manage Hospitals</h1>
+
+                <p>
+                    Register hospitals, manage consultation fees,
+                    and maintain hospital information and services.
+                </p>
+            </div>
+
+            <div class="admin-hero-icon">🏥</div>
+
+        </section>
+
+        <!-- HOSPITAL STATISTICS -->
+
+        <section class="admin-dashboard-stats">
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon">🏥</div>
+                <div>
+                    <h3 id="admin-total-hospitals">0</h3>
+                    <p>Total Hospitals</p>
+                    <span>Registered hospitals</span>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon">🟢</div>
+                <div>
+                    <h3 id="admin-active-hospitals">0</h3>
+                    <p>Active Hospitals</p>
+                    <span>Currently active hospitals</span>
+                </div>
+            </div>
+
+            <div class="admin-stat-card">
+                <div class="admin-stat-icon">🔴</div>
+                <div>
+                    <h3 id="admin-inactive-hospitals">0</h3>
+                    <p>Inactive Hospitals</p>
+                    <span>Inactive hospital records</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SEARCH AND FILTER -->
+
+        <section class="admin-patient-filters">
+
+            <div class="admin-filter-search">
+                <input
+                    type="text"
+                    id="admin-hospital-search"
+                    placeholder="Search hospitals by name or city..."
+                >
+            </div>
+
+            <div class="admin-filter-group">
+                <select id="admin-hospital-status-filter">
+                    <option value="all">All Status</option>
+                    <option value="active">Active</option>
+                    <option value="inactive">Inactive</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- HOSPITAL DIRECTORY -->
+
+        <div class="admin-patient-table-heading">
+
+            <div class="admin-doctor-heading-title">
+                <h2>Registered Hospital Records</h2>
+                <p>Manage hospital details and consultation fees.</p>
+            </div>
+
+            <div class="admin-patient-heading-actions">
+
+                <p class="admin-patient-visible-count">
+                    Showing <strong id="admin-visible-hospital-count">0 hospitals</strong>
+                </p>
+
+                <button id="admin-add-hospital-btn">
+                    + Add Hospital
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- HOSPITAL TABLE -->
+
+        <div class="admin-patient-table-wrapper">
+
+            <table class="admin-patient-table">
+
+                <thead>
+                    <tr>
+                        <th>Hospital Name</th>
+                        <th>Location</th>
+                        <th>Contact</th>
+                        <th>Consultation Fee</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="admin-hospital-table-body">
+
+                    <tr>
+                        <td colspan="6">Hospital records will load here.</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="admin-no-patients-message" id="admin-no-hospitals-message">
+
+            <div>🏥</div>
+
+            <h3>No Hospitals Found</h3>
+
+            <p>
+                No matching hospital records found.
+                Try changing your search or filter criteria.
+            </p>
+
+        </div>
+
+        <!-- HOSPITAL SERVICES MANAGEMENT -->
+
+        <section class="admin-hospital-services">
+
+            <div class="admin-patient-table-heading">
+
+                <div class="admin-doctor-heading-title">
+                    <h2>Hospital Services Management</h2>
+                    <p>Manage laboratory tests, scans, ECG, ambulance and other hospital services.</p>
+                </div>
+
+            </div>
+
+            <!-- SELECT HOSPITAL -->
+
+            <div class="admin-filter-group">
+
+                <label for="admin-service-hospital-select">
+                    Select Hospital
+                </label>
+
+                <select id="admin-service-hospital-select">
+                    <option value="">Select a hospital</option>
+                </select>
+
+            </div>
+
+            <!-- SERVICE TABLE HEADING -->
+
+            <div class="admin-patient-table-heading">
+
+                <div class="admin-doctor-heading-title">
+                    <h2>Available Hospital Services</h2>
+                    <p>View and manage service names, descriptions and prices.</p>
+                </div>
+
+                <button type="button" id="admin-add-service-btn" disabled>
+                    + Add Service
+                </button>
+
+            </div>
+
+            <!-- SERVICE TABLE -->
+
+            <div class="admin-patient-table-wrapper">
+
+                <table class="admin-patient-table">
+
+                    <thead>
+                        <tr>
+                            <th>Service Name</th>
+                            <th>Description</th>
+                            <th>Price (₹)</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="admin-hospital-services-table-body">
+
+                        <tr>
+                            <td colspan="5">
+                                Select a hospital to view its services.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div
+                class="admin-no-patients-message"
+                id="admin-no-hospital-services-message"
+            >
+
+                <div>🩺</div>
+
+                <h3>No Services Found</h3>
+
+                <p>No services are registered for this hospital yet.</p>
+
+            </div>
+
+        </section>
+
+        <!-- ADD / EDIT HOSPITAL SERVICE MODAL -->
+
+        <div class="admin-patient-modal" id="admin-service-modal">
+
+            <div class="admin-patient-modal-content">
+
+                <button type="button" id="close-admin-service-modal">×</button>
+
+                <h2 id="admin-service-modal-title">Add Hospital Service</h2>
+
+                <p>Enter the hospital service information below.</p>
+
+                <form id="admin-service-form">
+
+                    <label>Service Name</label>
+                    <input
+                        type="text"
+                        id="admin-service-name"
+                        placeholder="Example: X-Ray, ECG, Blood Test"
+                        required
+                    >
+
+                    <label>Description</label>
+                    <textarea
+                        id="admin-service-description"
+                        placeholder="Enter service description"
+                    ></textarea>
+
+                    <label>Service Price (₹)</label>
+                    <input
+                        type="number"
+                        id="admin-service-price"
+                        min="0"
+                        step="0.01"
+                        placeholder="Enter service price"
+                        required
+                    >
+
+                    <button type="submit" id="admin-save-service-btn">
+                        Save Service
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ADD HOSPITAL MODAL -->
+
+        <div class="admin-patient-modal" id="admin-add-hospital-modal">
+
+            <div class="admin-patient-modal-content">
+
+                <button type="button" id="close-add-hospital-modal">×</button>
+
+                <h2>Register New Hospital</h2>
+
+                <p>Enter the hospital information below.</p>
+
+                <form id="admin-add-hospital-form">
+
+                    <label>Hospital Name</label>
+                    <input
+                        type="text"
+                        id="new-hospital-name"
+                        placeholder="Enter hospital name"
+                        required
+                    >
+
+                    <label>Address</label>
+                    <textarea
+                        id="new-hospital-address"
+                        placeholder="Enter hospital address"
+                        required
+                    ></textarea>
+
+                    <label>City</label>
+                    <input
+                        type="text"
+                        id="new-hospital-city"
+                        placeholder="Enter city"
+                        required
+                    >
+
+                    <label>State</label>
+                    <input
+                        type="text"
+                        id="new-hospital-state"
+                        placeholder="Enter state"
+                        required
+                    >
+
+                    <label>Phone Number</label>
+                    <input
+                        type="tel"
+                        id="new-hospital-phone"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        placeholder="10-digit phone number"
+                        required
+                    >
+
+                    <label>Consultation Fee (₹)</label>
+                    <input
+                        type="number"
+                        id="new-hospital-fee"
+                        min="0"
+                        step="0.01"
+                        placeholder="Enter consultation fee"
+                        required
+                    >
+
+                    <label>Website (Optional)</label>
+                    <input
+                        type="url"
+                        id="new-hospital-website"
+                        placeholder="https://example.com"
+                    >
+
+                    <button type="submit">Register Hospital</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- ADMIN FOOTER -->
+
+    <footer class="admin-dashboard-footer">
+
+        <div class="admin-footer-content">
+
+            <div>
+                <h2>HealthCare<span>+</span></h2>
+                <p>Your Health, Our Priority.</p>
+            </div>
+
+            <div>
+                <h4>Administration Portal</h4>
+                <p>Dashboard</p>
+                <p>Doctor Management</p>
+                <p>Hospital Management</p>
+            </div>
+
+            <div>
+                <h4>Support</h4>
+                <p>Email: support@healthcareplus.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+
+        </div>
+
+        <div class="admin-footer-bottom">
+            <p>© 2026 HealthCare+. All Rights Reserved.</p>
+            <p>Designed for Better Healthcare.</p>
+        </div>
+
+    </footer>
+
+    <script src="../js/admin-manage-hospitals.js"></script>
+
+</body>
+</html>

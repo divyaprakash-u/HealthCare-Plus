@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Doctors | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="admin-dashboard-header">
+
+        <div class="admin-dashboard-logo">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Administration Portal</p>
+        </div>
+
+        <nav class="admin-dashboard-nav">
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="manage-patients.html">Manage Patients</a>
+
+            <a href="manage-doctors.html" class="active">Manage Doctors</a>
+
+            <a href="manage-hospitals.html">Manage Hospitals</a>
+
+            <a href="manage-appointments.html">
+                Manage Appointments
+            </a>
+
+        </nav>
+
+        <div class="admin-dashboard-profile">
+
+            <div class="admin-profile-icon">A</div>
+
+            <div>
+                <h4>Administrator</h4>
+                <span>System Admin</span>
+            </div>
+
+            <a href="login.html" class="admin-logout-btn">Logout</a>
+
+        </div>
+
+    </header>
+
+    <!-- ADMIN MANAGE DOCTORS PAGE -->
+
+    <main class="admin-dashboard-main">
+
+        <section class="admin-dashboard-hero">
+
+            <div>
+                <span>Doctor Administration</span>
+
+                <h1>Manage Doctors</h1>
+
+                <p>
+                    Manage doctor profiles, specializations and account status
+                    from one place.
+                </p>
+            </div>
+
+            <div class="admin-hero-icon">
+                👨‍⚕️
+            </div>
+
+        </section>
+        <!-- DOCTOR MANAGEMENT STATISTICS -->
+
+
+<section class="admin-dashboard-stats">
+
+    <!-- TOTAL DOCTORS -->
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">👨‍⚕️</div>
+        <div>
+            <h3 id="admin-total-doctors">4</h3>
+            <p>Total Doctors</p>
+            <span>All registered doctors</span>
+        </div>
+    </div>
+
+    <!-- ACTIVE DOCTORS -->
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🟢</div>
+        <div>
+            <h3 id="admin-active-doctors">3</h3>
+            <p>Active Doctors</p>
+            <span>Currently active accounts</span>
+        </div>
+    </div>
+
+    <!-- NEW DOCTORS -->
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🆕</div>
+        <div>
+            <h3>04</h3>
+            <p>New Doctors</p>
+            <span>Recently registered doctors</span>
+        </div>
+    </div>
+
+    <!-- INACTIVE DOCTORS -->
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🔴</div>
+        <div>
+            <h3 id="admin-inactive-doctors">1</h3>
+            <p>Inactive Doctors</p>
+            <span>Inactive doctor accounts</span>
+        </div>
+    </div>
+
+</section>
+
+<!-- DOCTOR SEARCH AND FILTERS -->
+
+<section class="admin-patient-filters">
+
+    <div class="admin-filter-search">
+        <input
+            type="text"
+            id="admin-doctor-search"
+            placeholder="Search doctors by name, ID or email..."
+        >
+    </div>
+
+    <div class="admin-filter-group">
+
+        <select id="admin-doctor-specialization-filter">
+            <option value="all">All Specializations</option>
+            <option value="cardiology">Cardiology</option>
+            <option value="neurology">Neurology</option>
+            <option value="dermatology">Dermatology</option>
+            <option value="orthopedics">Orthopedics</option>
+        </select>
+
+        <select id="admin-doctor-status-filter">
+            <option value="all">All Status</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+
+    </div>
+
+</section>
+<!-- REGISTERED DOCTOR DIRECTORY -->
+
+
+<div class="admin-patient-table-heading">
+
+    <!-- DIRECTORY TITLE -->
+    <div class="admin-doctor-heading-title">
+        <h2>Registered Doctor Records</h2>
+        <p>Manage doctor information and account status.</p>
+    </div>
+
+    <!-- DIRECTORY ACTIONS -->
+    <div class="admin-patient-heading-actions">
+
+        <p class="admin-patient-visible-count">
+            Showing <strong id="admin-visible-doctor-count">4 doctors</strong>
+        </p>
+
+        <span>4 Demo Records</span>
+
+        <button id="admin-add-doctor-btn">
+            + Add Doctor
+        </button>
+
+        <button id="admin-export-doctors-btn">
+            ↓ Export CSV
+        </button>
+
+        <button id="admin-print-doctors-btn">
+            🖨 Print
+        </button>
+
+        <button id="admin-reset-doctors-btn">
+            ↻ Reset Demo Data
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- DOCTOR DIRECTORY TABLE -->
+
+<div class="admin-patient-table-wrapper">
+
+    <table class="admin-patient-table">
+
+        <thead>
+            <tr>
+                <th>Doctor Details</th>
+                <th>Doctor ID</th>
+                <th>Specialization</th>
+                <th>Contact</th>
+                <th>Experience</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="admin-doctor-table-body">
+
+            <tr class="admin-doctor-row"
+    data-specialization="cardiology"
+    data-status="active">
+
+    <td>
+        <strong>Dr. Arun Kumar</strong>
+        <br>
+        <small>arun.kumar@healthcareplus.com</small>
+    </td>
+
+    <td>HC-DOC-1001</td>
+
+    <td>Cardiology</td>
+
+    <td>98765 20001</td>
+
+    <td>12 Years</td>
+
+    <td>
+        <span class="patient-active-status">Active</span>
+    </td>
+
+    <td>
+        <button class="admin-view-doctor-btn">View</button>
+        <button class="admin-edit-doctor-btn">Edit</button>
+        <button class="admin-toggle-doctor-status-btn">Change Status</button>
+    </td>
+
+</tr>
+<tr class="admin-doctor-row"
+    data-specialization="neurology"
+    data-status="active">
+
+    <td>
+        <strong>Dr. Priya Sharma</strong>
+        <br>
+        <small>priya.sharma@healthcareplus.com</small>
+    </td>
+
+    <td>HC-DOC-1002</td>
+
+    <td>Neurology</td>
+
+    <td>98765 20002</td>
+
+    <td>8 Years</td>
+
+    <td>
+        <span class="patient-active-status">Active</span>
+    </td>
+
+    <td>
+        <button class="admin-view-doctor-btn">View</button>
+        <button class="admin-edit-doctor-btn">Edit</button>
+        <button class="admin-toggle-doctor-status-btn">Change Status</button>
+    </td>
+
+</tr>
+<tr class="admin-doctor-row"
+    data-specialization="dermatology"
+    data-status="inactive">
+
+    <td>
+        <strong>Dr. Rahul Verma</strong>
+        <br>
+        <small>rahul.verma@healthcareplus.com</small>
+    </td>
+
+    <td>HC-DOC-1003</td>
+
+    <td>Dermatology</td>
+
+    <td>98765 20003</td>
+
+    <td>6 Years</td>
+
+    <td>
+        <span class="patient-inactive-status">Inactive</span>
+    </td>
+
+    <td>
+        <button class="admin-view-doctor-btn">View</button>
+        <button class="admin-edit-doctor-btn">Edit</button>
+        <button class="admin-toggle-doctor-status-btn">Change Status</button>
+    </td>
+
+</tr>
+<tr class="admin-doctor-row"
+    data-specialization="orthopedics"
+    data-status="active">
+
+    <td>
+        <strong>Dr. Sneha Raj</strong>
+        <br>
+        <small>sneha.raj@healthcareplus.com</small>
+    </td>
+
+    <td>HC-DOC-1004</td>
+
+    <td>Orthopedics</td>
+
+    <td>98765 20004</td>
+
+    <td>10 Years</td>
+
+    <td>
+        <span class="patient-active-status">Active</span>
+    </td>
+
+    <td>
+        <button class="admin-view-doctor-btn">View</button>
+        <button class="admin-edit-doctor-btn">Edit</button>
+        <button class="admin-toggle-doctor-status-btn">Change Status</button>
+    </td>
+
+</tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+<div class="admin-no-patients-message" id="admin-no-doctors-message">
+
+    <div>🔍</div>
+
+    <h3>No Doctors Found</h3>
+
+    <p>
+        No matching doctor records found.
+        Try changing your search or filter criteria.
+    </p>
+
+</div>
+<!-- NO DOCTORS FOUND MESSAGE -->
+
+<div class="admin-no-patients-message" id="admin-no-doctors-message">
+
+    <div>🔍</div>
+
+    <h3>No Doctors Found</h3>
+
+    <p>
+        No matching doctor records found.
+        Try changing your search or filter criteria.
+    </p>
+
+</div>
+
+</section>
+
+<!-- ADD DOCTOR MODAL -->
+
+<div class="admin-patient-modal" id="admin-add-doctor-modal">
+
+    <div class="admin-patient-modal-content">
+
+        <button type="button" id="close-add-doctor-modal">×</button>
+
+        <h2>Add New Doctor</h2>
+        <p>Enter the doctor's information below.</p>
+
+        <form id="admin-add-doctor-form">
+
+            <label>Doctor Name</label>
+            <input type="text" id="new-doctor-name" required
+                   placeholder="Enter doctor name">
+
+            <label>Email Address</label>
+            <input type="email" id="new-doctor-email" required
+                   placeholder="Enter email address">
+
+            <label>Doctor ID</label>
+            <input type="text" id="new-doctor-id" required
+                   placeholder="Example: HC-DOC-1005">
+
+            <label>Specialization</label>
+            <select id="new-doctor-specialization" required>
+                <option value="">Select Specialization</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="neurology">Neurology</option>
+                <option value="dermatology">Dermatology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="general">General Medicine</option>
+            </select>
+
+            <label>Contact Number</label>
+            <input type="tel" id="new-doctor-contact"
+                   pattern="[0-9]{10}" maxlength="10"
+                   placeholder="10-digit mobile number" required>
+
+            <label>Experience</label>
+            <input type="number" id="new-doctor-experience"
+                   min="0" max="60" required
+                   placeholder="Years of experience">
+
+            <label>Account Status</label>
+            <select id="new-doctor-status" required>
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+            </select>
+
+            <button type="submit">Add Doctor</button>
+
+        </form>
+
+    </div>
+
+</div>
+<!-- EDIT DOCTOR MODAL -->
+
+<div class="admin-patient-modal" id="admin-edit-doctor-modal">
+
+    <div class="admin-patient-modal-content">
+
+        <button type="button" id="close-edit-doctor-modal">×</button>
+
+        <h2>Edit Doctor Details</h2>
+        <p>Update the doctor's information below.</p>
+
+        <form id="admin-edit-doctor-form">
+
+            <label>Doctor Name</label>
+            <input type="text" id="edit-doctor-name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="edit-doctor-email" required>
+
+            <label>Doctor ID</label>
+            <input type="text" id="edit-doctor-id" readonly>
+
+            <label>Specialization</label>
+            <select id="edit-doctor-specialization" required>
+                <option value="cardiology">Cardiology</option>
+                <option value="neurology">Neurology</option>
+                <option value="dermatology">Dermatology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="general">General Medicine</option>
+            </select>
+
+            <label>Contact Number</label>
+            <input type="tel" id="edit-doctor-contact"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Experience</label>
+            <input type="number" id="edit-doctor-experience"
+                   min="0" max="60" required>
+
+            <label>Account Status</label>
+            <select id="edit-doctor-status" required>
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+            </select>
+
+            <button type="submit">Save Changes</button>
+
+        </form>
+
+    </div>
+
+</div>
+<!-- ADMIN DOCTOR DETAILS MODAL -->
+
+<div class="admin-patient-modal" id="admin-doctor-modal">
+
+    <div class="admin-patient-modal-content">
+
+        <button class="admin-patient-modal-close"
+            id="close-admin-doctor-modal">&times;</button>
+
+        <h2>Doctor Details</h2>
+
+        <p class="admin-patient-modal-subtitle">
+            Registered doctor information
+        </p>
+
+        <div class="admin-patient-modal-details">
+
+            <p>
+                <strong>Doctor Name:</strong>
+                <span id="modal-admin-doctor-name"></span>
+            </p>
+
+            <p>
+                <strong>Doctor ID:</strong>
+                <span id="modal-admin-doctor-id"></span>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <span id="modal-admin-doctor-email"></span>
+            </p>
+
+            <p>
+                <strong>Specialization:</strong>
+                <span id="modal-admin-doctor-specialization"></span>
+            </p>
+
+            <p>
+                <strong>Contact:</strong>
+                <span id="modal-admin-doctor-contact"></span>
+            </p>
+
+            <p>
+                <strong>Experience:</strong>
+                <span id="modal-admin-doctor-experience"></span>
+            </p>
+
+            <p>
+                <strong>Account Status:</strong>
+                <span id="modal-admin-doctor-status"></span>
+            </p>
+
+        </div>
+
+        <p class="admin-patient-demo-note">
+            Demo information only — fictional doctor record.
+        </p>
+
+    </div>
+
+</div>
+
+    </main>
+    <!-- ADMIN DASHBOARD FOOTER -->
+
+<footer class="admin-dashboard-footer">
+
+    <div class="admin-footer-content">
+
+        <div>
+            <h2>HealthCare<span>+</span></h2>
+            <p>Your Health, Our Priority.</p>
+        </div>
+
+        <div>
+            <h4>Administration Portal</h4>
+            <p>Dashboard</p>
+            <p>Patient Management</p>
+            <p>Doctor Management</p>
+        </div>
+
+        <div>
+            <h4>Support</h4>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+        </div>
+
+    </div>
+
+    <div class="admin-footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Designed for Better Healthcare.</p>
+    </div>
+
+</footer>
+
+<script src="../js/admin-manage-doctors.js"></script>
+</body>
+</html>

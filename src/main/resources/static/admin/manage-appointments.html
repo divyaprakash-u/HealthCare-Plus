@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Appointments | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <body>
+
+    <!-- ADMIN HEADER -->
+
+    <header class="admin-dashboard-header">
+
+        <div class="admin-dashboard-logo">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Admin Portal</p>
+        </div>
+
+        <nav class="admin-dashboard-nav">
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="manage-patients.html">Manage Patients</a>
+
+            <a href="manage-doctors.html">Manage Doctors</a>
+
+            <a href="manage-hospitals.html">Manage Hospitals</a>
+
+            <a href="manage-appointments.html" class="active">
+                Manage Appointments
+            </a>
+
+    
+
+
+        </nav>
+
+        <div class="admin-dashboard-profile">
+
+    <div class="admin-profile-icon">A</div>
+
+    <div>
+        <h4>Administrator</h4>
+        <span>System Admin</span>
+    </div>
+
+    <a href="login.html" class="admin-logout-btn">Logout</a>
+
+</div>
+
+    </header>
+    <!-- ADMIN MAIN CONTENT -->
+
+<main class="admin-dashboard-main">
+
+    <!-- PAGE HEADING -->
+
+    <section class="admin-dashboard-hero">
+
+        <div>
+            <span class="admin-hero-badge">
+                Appointment Administration
+            </span>
+
+            <h1>Manage Appointments</h1>
+
+            <p>
+                View, monitor and manage patient appointments
+                from one place.
+            </p>
+        </div>
+
+        <div class="admin-hero-icon">
+            📅
+        </div>
+
+    </section>
+    <!-- APPOINTMENT STATISTICS -->
+
+<section class="admin-dashboard-stats">
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">📅</div>
+        <div>
+            <h3 id="admin-total-appointments">156</h3>
+            <p>Total Appointments</p>
+            <span>All registered appointments</span>
+        </div>
+    </div>
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🟢</div>
+        <div>
+            <h3 id="admin-completed-appointments">98</h3>
+            <p>Completed</p>
+            <span>Successfully completed</span>
+        </div>
+    </div>
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🆕</div>
+        <div>
+            <h3 id="admin-pending-appointments">18</h3>
+            <p>Pending</p>
+            <span>Awaiting confirmation</span>
+        </div>
+    </div>
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">❌</div>
+        <div>
+            <h3 id="admin-cancelled-appointments">40</h3>
+            <p>Cancelled</p>
+            <span>Cancelled appointments</span>
+        </div>
+    </div>
+
+</section>
+<!-- APPOINTMENT SEARCH AND FILTERS -->
+
+<section class="admin-patient-filters">
+
+    <div class="admin-filter-search">
+
+        <input
+            type="text"
+            id="admin-appointment-search"
+            placeholder="Search by patient name or appointment ID..."
+        >
+
+    </div>
+
+    <div class="admin-filter-group">
+
+        <select id="admin-appointment-status-filter">
+            <option value="all">All Status</option>
+            <option value="upcoming">Upcoming</option>
+            <option value="completed">Completed</option>
+            <option value="cancelled">Cancelled</option>
+            <option value="pending">Pending</option>
+        </select>
+
+        <select id="admin-appointment-department-filter">
+            <option value="all">All Departments</option>
+            <option value="cardiology">Cardiology</option>
+            <option value="neurology">Neurology</option>
+            <option value="dermatology">Dermatology</option>
+            <option value="orthopedics">Orthopedics</option>
+            <option value="general">General Medicine</option>
+        </select>
+
+    </div>
+
+</section>
+<!-- APPOINTMENT DIRECTORY -->
+
+<section class="admin-patient-directory">
+
+    <div class="admin-patient-table-heading">
+
+        <div class="admin-doctor-heading-title">
+
+            <h2>Registered Appointment Records</h2>
+
+            <p>
+                View and manage patient appointment information.
+            </p>
+
+        </div>
+
+        <div class="admin-patient-heading-actions">
+
+            <p class="admin-patient-visible-count">
+                Showing <strong id="admin-visible-appointment-count">4</strong> appointments
+            </p>
+
+            <span>4 Demo Records</span>
+
+            <button type="button" id="admin-export-appointments-btn">
+                Export CSV
+            </button>
+
+            <button type="button" id="admin-print-appointments-btn">
+                Print
+            </button>
+
+            <button type="button" id="admin-reset-appointments-btn">
+                Reset Demo Data
+            </button>
+
+        </div>
+
+    </div>
+    <!-- APPOINTMENT TABLE -->
+
+<div class="admin-patient-table-wrapper">
+
+    <table class="admin-patient-table">
+
+        <thead>
+            <tr>
+                <th>Patient Details</th>
+                <th>Appointment ID</th>
+                <th>Doctor</th>
+                <th>Department</th>
+                <th>Date & Time</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="admin-appointment-table-body">
+
+            <tr class="admin-appointment-row"
+    data-status="upcoming"
+    data-department="cardiology">
+
+    <td>
+        <strong>Rahul Sharma</strong><br>
+        <small>HC-PAT-1001</small>
+    </td>
+
+    <td>APT-001</td>
+
+    <td>Dr. Arun Kumar</td>
+
+    <td>Cardiology</td>
+
+    <td>
+        14 Dec 2026<br>
+        <small>09:00 AM</small>
+    </td>
+
+    <td>
+        <span class="patient-active-status">
+            Upcoming
+        </span>
+    </td>
+
+    <td>
+        <button class="admin-view-appointment-btn">
+            View
+        </button>
+
+        <button class="admin-update-appointment-btn">
+            Update Status
+        </button>
+    </td>
+
+</tr>
+<tr class="admin-appointment-row"
+    data-status="pending"
+    data-department="neurology">
+
+    <td>
+        <strong>Priya Kumar</strong><br>
+        <small>HC-PAT-1002</small>
+    </td>
+
+    <td>APT-002</td>
+
+    <td>Dr. Priya Sharma</td>
+
+    <td>Neurology</td>
+
+    <td>
+        14 Dec 2026<br>
+        <small>10:30 AM</small>
+    </td>
+
+    <td>
+        <span class="patient-inactive-status">
+            Pending
+        </span>
+    </td>
+
+    <td>
+        <button class="admin-view-appointment-btn">
+            View
+        </button>
+
+        <button class="admin-update-appointment-btn">
+            Update Status
+        </button>
+    </td>
+
+</tr>
+<tr class="admin-appointment-row"
+    data-status="completed"
+    data-department="general">
+
+    <td>
+        <strong>Arun Raj</strong><br>
+        <small>HC-PAT-1003</small>
+    </td>
+
+    <td>APT-003</td>
+
+    <td>Dr. Rahul Verma</td>
+
+    <td>General Medicine</td>
+
+    <td>
+        14 Dec 2026<br>
+        <small>11:30 AM</small>
+    </td>
+
+    <td>
+        <span class="patient-active-status">
+            Completed
+        </span>
+    </td>
+
+    <td>
+        <button class="admin-view-appointment-btn">
+            View
+        </button>
+
+        <button class="admin-update-appointment-btn">
+            Update Status
+        </button>
+    </td>
+
+</tr>
+<tr class="admin-appointment-row"
+    data-status="cancelled"
+    data-department="cardiology">
+
+    <td>
+        <strong>Divya S</strong><br>
+        <small>HC-PAT-1004</small>
+    </td>
+
+    <td>APT-004</td>
+
+    <td>Dr. Arun Kumar</td>
+
+    <td>Cardiology</td>
+
+    <td>
+        14 Dec 2026<br>
+        <small>02:00 PM</small>
+    </td>
+
+    <td>
+        <span class="patient-inactive-status">
+            Cancelled
+        </span>
+    </td>
+
+    <td>
+        <button class="admin-view-appointment-btn">
+            View
+        </button>
+
+        <button class="admin-update-appointment-btn">
+            Update Status
+        </button>
+    </td>
+
+</tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+<!-- NO APPOINTMENTS MESSAGE -->
+
+<div id="admin-no-appointments-message"
+     class="admin-no-patients-message"
+     style="display: none;">
+
+    <h3>No Appointments Found</h3>
+
+    <p>
+        No appointment records match your search or selected filters.
+    </p>
+
+</div>
+
+</section>
+<!-- VIEW APPOINTMENT MODAL -->
+
+<div class="admin-patient-modal" id="admin-appointment-modal">
+
+    <div class="admin-patient-modal-content">
+
+        <button type="button" id="close-admin-appointment-modal">×</button>
+
+        <h2>Appointment Details</h2>
+
+        <p>View complete appointment information below.</p>
+
+        <div class="admin-appointment-details">
+
+            <p><strong>Patient Name:</strong>
+                <span id="modal-appointment-patient"></span>
+            </p>
+
+            <p><strong>Patient ID:</strong>
+                <span id="modal-appointment-patient-id"></span>
+            </p>
+
+            <p><strong>Appointment ID:</strong>
+                <span id="modal-appointment-id"></span>
+            </p>
+
+            <p><strong>Doctor:</strong>
+                <span id="modal-appointment-doctor"></span>
+            </p>
+
+            <p><strong>Department:</strong>
+                <span id="modal-appointment-department"></span>
+            </p>
+
+            <p><strong>Date:</strong>
+                <span id="modal-appointment-date"></span>
+            </p>
+
+            <p><strong>Time:</strong>
+                <span id="modal-appointment-time"></span>
+            </p>
+
+            <p><strong>Status:</strong>
+                <span id="modal-appointment-status"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- UPDATE APPOINTMENT STATUS MODAL -->
+
+<div class="admin-patient-modal" id="admin-update-appointment-modal">
+
+    <div class="admin-patient-modal-content">
+
+        <button type="button" id="close-update-appointment-modal">×</button>
+
+        <h2>Update Appointment Status</h2>
+
+        <p>Change the current appointment status.</p>
+
+        <form id="admin-update-appointment-form">
+
+            <label>Appointment ID</label>
+
+            <input type="text"
+                   id="update-appointment-id"
+                   readonly>
+
+            <label>Patient Name</label>
+
+            <input type="text"
+                   id="update-appointment-patient"
+                   readonly>
+
+            <label>Appointment Status</label>
+
+            <select id="update-appointment-status" required>
+
+                <option value="upcoming">Upcoming</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+                <option value="cancelled">Cancelled</option>
+
+            </select>
+
+            <button type="submit">
+                Save Status
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</main>
+<!-- ADMIN FOOTER -->
+
+<footer class="admin-dashboard-footer">
+
+    <div class="admin-footer-content">
+
+        <div>
+            <h2>HealthCare<span>+</span></h2>
+
+            <p>
+                Your health, our priority. Managing healthcare
+                with care and responsibility.
+            </p>
+        </div>
+
+        <div>
+            <h3>Admin Portal</h3>
+            <p>Dashboard</p>
+            <p>Manage Patients</p>
+            <p>Manage Doctors</p>
+            <p>Manage Appointments</p>
+        </div>
+
+    </div>
+
+    <div class="admin-footer-bottom">
+
+        <p>
+            © 2026 HealthCare+. All rights reserved.
+        </p>
+
+        <p>Admin Management System</p>
+
+    </div>
+
+</footer>
+<script src="../js/admin-manage-appointments.js"></script>
+</body>
+
+</html>

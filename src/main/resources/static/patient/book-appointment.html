@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- NAVIGATION BAR -->
+
+<header class="dashboard-header">
+
+    <div class="logo">
+        <h2>HealthCare+</h2>
+    </div>
+
+    <nav class="dashboard-nav">
+            <a href="dashboard.html" >Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="my-appointments.html" class="active">Appointments</a>
+            <a href="medical-records.html">Medical Records</a>
+            <a href="medicine-reminder.html">Medicine Reminders</a>
+            <a href="emergency-access.html">Emergency Access</a>
+            <a href="healthcare-schemes.html">Healthcare Schemes</a>
+            <a href="profile.html">Profile</a>
+    </nav>
+
+</header>
+<!-- APPOINTMENT PAGE TITLE -->
+
+<section class="appointment-hero">
+
+    <h1>Book Your Doctor Appointment</h1>
+
+    <p>
+        Schedule your consultation with experienced healthcare professionals.
+        Your health deserves the best care.
+    </p>
+
+</section>
+<!-- APPOINTMENT BOOKING FORM -->
+
+<section class="appointment-booking-section">
+
+    <div class="appointment-form-container">
+
+        <div class="section-title">
+            <h2>Appointment Details 📅</h2>
+            <p>Enter your details to schedule an appointment.</p>
+        </div>
+        <!-- PATIENT INFORMATION -->
+
+<div class="form-group">
+
+    <label for="patient-name">Patient Full Name</label>
+    <input
+        type="text"
+        id="patient-name"
+        placeholder="Enter your full name"
+        required
+    >
+
+</div>
+
+<div class="form-group">
+
+    <label for="patient-email">Email Address</label>
+    <input
+        type="email"
+        id="patient-email"
+        placeholder="Enter your email address"
+        required
+    >
+
+</div>
+
+<div class="form-group">
+
+    <label for="patient-phone">Phone Number</label>
+    <input
+        type="tel"
+        id="patient-phone"
+        placeholder="Enter your 10-digit phone number"
+        maxlength="10"
+        required
+    >
+
+</div>
+<div class="form-group">
+
+    <label for="appointment-doctor">Select Doctor</label>
+
+   <select id="appointment-doctor" required>
+    <option value="">Loading doctors...</option>
+</select>
+
+</div>
+<!-- APPOINTMENT DATE -->
+
+<div class="form-group">
+
+    <label for="appointment-date">Select Appointment Date</label>
+
+    <input
+        type="date"
+        id="appointment-date"
+        required
+    >
+
+</div>
+<!-- APPOINTMENT TIME -->
+
+<div class="form-group">
+
+    <label for="appointment-time">Select Appointment Time</label>
+
+    <select id="appointment-time" required>
+
+        <option value="">Choose a Time</option>
+        <option>09:00 AM</option>
+        <option>10:00 AM</option>
+        <option>11:00 AM</option>
+        <option>12:00 PM</option>
+        <option>02:00 PM</option>
+        <option>03:00 PM</option>
+        <option>04:00 PM</option>
+        <option>05:00 PM</option>
+
+    </select>
+
+</div>
+<!-- APPOINTMENT TYPE -->
+
+<div class="form-group">
+
+    <label for="appointment-type">Appointment Type</label>
+
+    <select id="appointment-type" required>
+
+        <option value="">Choose Appointment Type</option>
+        <option value="In-Person">In-Person Consultation</option>
+        <option value="Online">Online Consultation</option>
+
+    </select>
+
+</div>
+<!-- REASON FOR APPOINTMENT -->
+
+<div class="form-group">
+    <label for="appointment-reason">Reason for Appointment (Optional)</label>
+    <textarea id="appointment-reason" rows="4"
+        placeholder="Describe your health concern..."></textarea>
+</div>
+<!-- BOOK APPOINTMENT BUTTON -->
+
+<div class="form-group">
+
+    <button type="button" id="confirm-appointment-btn">
+        Confirm Appointment
+    </button>
+
+</div>
+
+    </div>
+
+</section>
+<!-- APPOINTMENT CONFIRMATION SUMMARY -->
+
+<section class="appointment-confirmation-section" id="appointment-confirmation" style="display: none;">
+
+    <div class="appointment-confirmation-container">
+
+        <div class="confirmation-success-icon">
+    ✓
+</div>
+
+<h2>Appointment Confirmed!</h2>
+
+<p>Your appointment details have been successfully submitted.</p>
+
+        <div id="confirmation-details"></div>
+        <button type="button" id="print-appointment-btn">
+    Print Appointment
+</button>
+        <button type="button" id="book-another-appointment-btn">
+    Book Another Appointment
+</button>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="dashboard-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>HealthCare+</h2>
+            <p>Your Health, Our Priority.</p>
+            <p>Making healthcare accessible, simple and convenient for everyone.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="book-appointment.html">Book Appointment</a>
+            <a href="dashboard.html#medical-records">Medical Records</a>
+        </div>
+
+        <div class="footer-support">
+            <h3>Patient Support</h3>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Available: Monday - Saturday</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Your Health, Our Priority.</p>
+    </div>
+
+</footer>
+
+<script src="../js/book-appointment.js"></script>
+</body>
+</html>

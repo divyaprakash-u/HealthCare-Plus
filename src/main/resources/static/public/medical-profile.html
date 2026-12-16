@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patient Medical Profile | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/public-medical-profile.css">
+</head>
+
+<body>
+
+    <header class="profile-header">
+        <h1>HealthCare+</h1>
+        <p>Patient Medical Profile</p>
+    </header>
+
+    <main class="profile-container">
+
+        <section class="profile-welcome">
+            <h2 id="patient-name">Loading Patient Profile...</h2>
+            <p>Medical information and health history</p>
+        </section>
+
+        <div id="loading-message">
+            Loading medical information...
+        </div>
+
+        <div id="error-message" hidden>
+            Unable to load patient medical profile.
+        </div>
+
+        <!-- 1. PATIENT PERSONAL DETAILS -->
+        <section class="profile-section">
+            <h2>1. Patient Personal Details</h2>
+            <div id="personal-details"></div>
+        </section>
+
+        <!-- 2. EMERGENCY MEDICAL SUMMARY -->
+        <section class="profile-section">
+            <h2>2. Emergency Medical Summary</h2>
+            <div id="emergency-details"></div>
+        </section>
+
+        <!-- 3. MEDICAL RECORDS -->
+        <section class="profile-section">
+            <h2>3. Medical Records</h2>
+            <div id="medical-records"></div>
+        </section>
+
+        <!-- 4. MEDICINE REMINDERS -->
+        <section class="profile-section">
+            <h2>4. Medicine Reminders</h2>
+            <div id="medicine-reminders"></div>
+        </section>
+
+        <!-- 5. DOCTOR PRESCRIPTIONS -->
+        <section class="profile-section">
+            <h2>5. Doctor Prescriptions</h2>
+            <div id="prescriptions"></div>
+        </section>
+
+        <!-- 6. APPOINTMENT HISTORY -->
+        <section class="profile-section">
+            <h2>6. Appointment History</h2>
+            <div id="appointments"></div>
+        </section>
+
+    </main>
+
+    <footer class="profile-footer">
+        <p>Your health, our priority.</p>
+        <p>&copy; 2026 HealthCare+ | All Rights Reserved</p>
+    </footer>
+
+    <script src="../js/public-medical-profile.js"></script>
+
+</body>
+</html>

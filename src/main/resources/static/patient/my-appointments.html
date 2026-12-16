@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Appointments | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- DASHBOARD NAVIGATION BAR -->
+
+    <header class="dashboard-header">
+
+        <div class="logo">
+            <h2>HealthCare+</h2>
+        </div>
+
+        <nav class="dashboard-nav">
+            <a href="dashboard.html" >Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="my-appointments.html" class="active">Appointments</a>
+            <a href="medical-records.html">Medical Records</a>
+            <a href="medicine-reminder.html">Medicine Reminders</a>
+            <a href="emergency-access.html">Emergency Access</a>
+            <a href="healthcare-schemes.html">Healthcare Schemes</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+    </header>
+    <!-- MY APPOINTMENTS HERO SECTION -->
+
+<section class="appointments-hero">
+
+    <h1>My Appointments</h1>
+
+    <p>
+        Manage your healthcare appointments in one place.
+        View upcoming consultations and your appointment history.
+    </p>
+
+</section>
+<!-- APPOINTMENT SUMMARY CARDS -->
+
+<section class="appointment-summary-section">
+
+    <div class="appointment-summary-container">
+
+        <div class="appointment-summary-card">
+            <h3>Upcoming Appointments</h3>
+            <h2 id="upcoming-count">2</h2>
+            <p>Scheduled consultations</p>
+        </div>
+
+        <div class="appointment-summary-card">
+            <h3>Completed Appointments</h3>
+            <h2 id="completed-count">5</h2>
+            <p>Successfully completed</p>
+        </div>
+
+        <div class="appointment-summary-card">
+            <h3>Cancelled Appointments</h3>
+            <h2 id="cancelled-count">1</h2>
+            <p>Cancelled consultations</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- UPCOMING APPOINTMENTS SECTION -->
+<section class="my-appointments-section" id="upcoming-appointments">
+    <div class="section-title">
+        <h2>Upcoming Appointments 📅</h2>
+        <p>View your scheduled doctor consultations.</p>
+    </div>
+
+    <div class="appointments-list" id="upcoming-appointments-list">
+        <!-- Appointments will load here -->
+    </div>
+</section>
+
+<!-- COMPLETED APPOINTMENTS SECTION -->
+<section class="my-appointments-section" id="completed-appointments">
+    <div class="section-title">
+        <h2>Completed Appointments ✔️</h2>
+        <p>Review your previous doctor consultations.</p>
+    </div>
+
+    <div class="appointments-list" id="completed-appointments-list">
+        <!-- Appointments will load here -->
+    </div>
+</section>
+
+<!-- CANCELLED APPOINTMENTS SECTION -->
+<section class="my-appointments-section" id="cancelled-appointments">
+    <div class="section-title">
+        <h2>Cancelled Appointments ❌</h2>
+        <p>View your previously cancelled consultations.</p>
+    </div>
+
+    <div class="appointments-list" id="cancelled-appointments-list">
+        <!-- Appointments will load here -->
+    </div>
+</section>
+<!-- COMPLETED APPOINTMENTS SECTION -->
+
+<section class="my-appointments-section" id="completed-appointments">
+
+    <div class="section-title">
+        <h2>Completed Appointments ✔️</h2>
+        <p>Review your previous doctor consultations.</p>
+    </div>
+
+    <div class="appointments-list">
+
+        <div class="patient-appointment-card">
+
+            <div class="appointment-card-header">
+                <h3>Dr. Michael Brown</h3>
+                <span class="appointment-status completed-status">Completed</span>
+            </div>
+
+            <p><strong>Specialization:</strong> Neurologist</p>
+            <p><strong>Date:</strong> 05 December 2026</p>
+            <p><strong>Time:</strong> 09:00 AM</p>
+            <p><strong>Type:</strong> In-Person Consultation</p>
+
+            <div class="appointment-card-actions">
+                <button type="button" class="view-appointment-btn">View Details</button>
+            </div>
+
+        </div>
+
+        <div class="patient-appointment-card">
+
+            <div class="appointment-card-header">
+                <h3>Dr. Emily Davis</h3>
+                <span class="appointment-status completed-status">Completed</span>
+            </div>
+
+            <p><strong>Specialization:</strong> Dermatologist</p>
+            <p><strong>Date:</strong> 01 December 2026</p>
+            <p><strong>Time:</strong> 02:00 PM</p>
+            <p><strong>Type:</strong> Online Consultation</p>
+
+            <div class="appointment-card-actions">
+                <button type="button" class="view-appointment-btn">View Details</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- CANCELLED APPOINTMENTS SECTION -->
+
+<section class="my-appointments-section" id="cancelled-appointments">
+
+    <div class="section-title">
+        <h2>Cancelled Appointments ❌</h2>
+        <p>View your previously cancelled consultations.</p>
+    </div>
+
+    <div class="appointments-list">
+
+        <div class="patient-appointment-card">
+
+            <div class="appointment-card-header">
+                <h3>Dr. David Miller</h3>
+                <span class="appointment-status cancelled-status">Cancelled</span>
+            </div>
+
+            <p><strong>Specialization:</strong> Pediatrician</p>
+            <p><strong>Date:</strong> 10 December 2026</p>
+            <p><strong>Time:</strong> 03:00 PM</p>
+            <p><strong>Type:</strong> In-Person Consultation</p>
+
+            <div class="appointment-card-actions">
+                <button type="button" class="view-appointment-btn">View Details</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- PATIENT DASHBOARD FOOTER -->
+
+<footer class="dashboard-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>HealthCare+</h2>
+            <p>Your Health, Our Priority.</p>
+            <p>Making healthcare accessible, simple and convenient for everyone.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="find-doctors.html">Find Doctors</a>
+            <a href="book-appointment.html">Book Appointment</a>
+            <a href="my-appointments.html">My Appointments</a>
+        </div>
+
+        <div class="footer-support">
+            <h3>Patient Support</h3>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Available: Monday - Saturday</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Your Health, Our Priority.</p>
+    </div>
+
+</footer>
+<script src="../js/my-appointments.js"></script>
+</body>
+
+</html>

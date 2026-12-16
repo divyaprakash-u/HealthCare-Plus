@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Patients | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    
+<header class="admin-dashboard-header">
+
+    <div class="admin-dashboard-logo">
+        <h2>HealthCare<span>+</span></h2>
+        <p>Administration Portal</p>
+    </div>
+
+    <nav class="admin-dashboard-nav">
+        <a href="dashboard.html">Dashboard</a>
+
+            <a href="manage-patients.html" class="active">Manage Patients</a>
+
+            <a href="manage-doctors.html">Manage Doctors</a>
+
+            <a href="manage-hospitals.html">Manage Hospitals</a>
+
+            <a href="manage-appointments.html">
+                Manage Appointments
+            </a>
+    </nav>
+
+    <div class="admin-dashboard-profile">
+        <div class="admin-profile-icon">A</div>
+
+        <div>
+            <h4>Administrator</h4>
+            <span>System Admin</span>
+        </div>
+
+        <a href="login.html" class="admin-logout-btn">Logout</a>
+    </div>
+
+</header>
+
+<main class="admin-dashboard-main">
+
+    <!-- MANAGE PATIENTS HERO -->
+
+    <section class="admin-dashboard-hero">
+
+        <div>
+
+            <span class="admin-hero-badge">
+                Patient Administration
+            </span>
+
+            <h1>Manage Patients</h1>
+
+            <p>
+                View, search and manage patient information
+                from your healthcare administration portal.
+            </p>
+
+        </div>
+
+        <div class="admin-hero-icon">👥</div>
+
+    </section>
+    <!-- PATIENT MANAGEMENT STATISTICS -->
+
+<section class="admin-dashboard-stats">
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">👥</div>
+        <div>
+            <h3 id="admin-total-patients">248</h3>
+            <p>Total Patients</p>
+            <span>All registered patients</span>
+        </div>
+    </div>
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🟢</div>
+        <div>
+            <h3 id="admin-active-patients">198</h3>
+            <p>Active Patients</p>
+            <span>Currently active</span>
+        </div>
+    </div>
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">🆕</div>
+        <div>
+            <h3>18</h3>
+            <p>New Patients</p>
+            <span>Registered this month</span>
+        </div>
+    </div>
+
+    <div class="admin-stat-card">
+        <div class="admin-stat-icon">⚪</div>
+        <div>
+            <h3 id="admin-inactive-patients">50</h3>
+            <p>Inactive Patients</p>
+            <span>Currently inactive</span>
+        </div>
+    </div>
+
+</section>
+
+<!-- PATIENT SEARCH AND FILTER SECTION -->
+
+<section class="admin-patient-filters">
+
+    <div class="admin-section-heading">
+        <div>
+            <h2>Patient Directory</h2>
+            <p>Search and filter registered patient records.</p>
+        </div>
+    </div>
+
+    <div class="admin-patient-filter-controls">
+
+        <input
+            type="text"
+            id="admin-patient-search"
+            placeholder="Search by patient name or ID..."
+        >
+
+        <select id="admin-patient-gender-filter">
+            <option value="all">All Genders</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <select id="admin-patient-status-filter">
+            <option value="all">All Statuses</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+
+    </div>
+
+</section>
+
+<!-- ADMIN PATIENT DIRECTORY TABLE -->
+
+<section class="admin-patient-directory">
+
+    <div class="admin-patient-table-heading">
+
+        <div>
+            <h2>Registered Patient Records</h2>
+            <p>Patient information and account status.</p>
+        </div>
+
+        <p class="admin-patient-visible-count">
+            Showing <strong id="admin-visible-patient-count">4</strong> patients
+        </p>
+        <span>4 Demo Records</span>
+        <button id="admin-export-patients-btn">
+    ↓ Export CSV
+</button>
+<button id="admin-print-patients-btn">
+    🖨 Print Patients
+</button>
+<button id="admin-reset-patients-btn">
+    ↻ Reset Patient Data
+</button>
+
+    </div>
+
+                
+
+    <div class="admin-patient-table-wrapper">
+
+        <table class="admin-patient-table">
+
+            <thead>
+                <tr>
+                    <th>Patient Details</th>
+                    <th>Patient ID</th>
+                    <th>Age / Gender</th>
+                    <th>Contact</th>
+                    <th>Registration Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr class="admin-patient-row"
+    data-gender="male"
+    data-status="active">
+
+    <td>Rahul Sharma</td>
+    <td>HC-PAT-1001</td>
+    <td>32 / Male</td>
+    <td>98765 10001</td>
+    <td>10 Dec 2026</td>
+
+    <td>
+        <span class="patient-active-status">Active</span>
+    </td>
+
+    <td>
+        <button class="admin-view-patient-btn">View</button>
+
+        <button class="admin-toggle-patient-status-btn">
+            Change Status
+        </button>
+    </td>
+
+</tr>
+
+                <tr class="admin-patient-row"
+    data-gender="female"
+    data-status="active">
+
+    <td>Priya Kumar</td>
+    <td>HC-PAT-1002</td>
+    <td>28 / Female</td>
+    <td>98765 10002</td>
+    <td>12 Dec 2026</td>
+
+    <td>
+        <span class="patient-active-status">Active</span>
+    </td>
+
+    <td>
+        <button class="admin-view-patient-btn">View</button>
+
+        <button class="admin-toggle-patient-status-btn">
+            Change Status
+        </button>
+    </td>
+
+</tr>
+
+                <tr class="admin-patient-row"
+    data-gender="male"
+    data-status="inactive">
+
+    <td>Arun Raj</td>
+    <td>HC-PAT-1003</td>
+    <td>45 / Male</td>
+    <td>98765 10003</td>
+    <td>05 Nov 2026</td>
+
+    <td>
+        <span class="patient-inactive-status">Inactive</span>
+    </td>
+
+    <td>
+        <button class="admin-view-patient-btn">View</button>
+
+        <button class="admin-toggle-patient-status-btn">
+            Change Status
+        </button>
+    </td>
+
+</tr>
+
+                <tr class="admin-patient-row"
+    data-gender="female"
+    data-status="active">
+
+    <td>Divya S</td>
+    <td>HC-PAT-1004</td>
+    <td>24 / Female</td>
+    <td>98765 10004</td>
+    <td>13 Dec 2026</td>
+
+    <td>
+        <span class="patient-active-status">Active</span>
+    </td>
+
+    <td>
+        <button class="admin-view-patient-btn">View</button>
+
+        <button class="admin-toggle-patient-status-btn">
+            Change Status
+        </button>
+    </td>
+
+</tr>
+
+            </tbody>
+
+        </table>
+
+<div class="admin-no-patients-message" id="admin-no-patients-message">
+
+    <div>🔍</div>
+
+    <h3>No Patients Found</h3>
+
+    <p>
+        No matching patient records found.
+        Try changing your search or filter criteria.
+    </p>
+
+</div>
+
+
+    </div>
+
+</section>
+
+<!-- ADMIN PATIENT DETAILS MODAL -->
+
+<div class="admin-patient-modal" id="admin-patient-modal">
+
+    <div class="admin-patient-modal-content">
+
+        <button class="admin-patient-modal-close"
+                id="close-admin-patient-modal">&times;</button>
+
+        <h2>Patient Details</h2>
+
+        <p class="admin-patient-modal-subtitle">
+            Registered patient information
+        </p>
+
+        <div class="admin-patient-modal-details">
+
+            <p><strong>Patient Name:</strong>
+                <span id="modal-admin-patient-name"></span>
+            </p>
+
+            <p><strong>Patient ID:</strong>
+                <span id="modal-admin-patient-id"></span>
+            </p>
+
+            <p><strong>Age / Gender:</strong>
+                <span id="modal-admin-patient-age"></span>
+            </p>
+
+            <p><strong>Contact:</strong>
+                <span id="modal-admin-patient-contact"></span>
+            </p>
+
+            <p><strong>Registration Date:</strong>
+                <span id="modal-admin-patient-date"></span>
+            </p>
+
+            <p><strong>Account Status:</strong>
+                <span id="modal-admin-patient-status"></span>
+            </p>
+
+        </div>
+
+        <p class="admin-patient-demo-note">
+            Demo information only — fictional patient record.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+</main>
+
+<!-- ADMIN PATIENT PAGE FOOTER -->
+
+<footer class="admin-dashboard-footer">
+
+    <div class="admin-footer-content">
+
+        <div>
+            <h2>HealthCare<span>+</span></h2>
+            <p>Your Health, Our Priority.</p>
+        </div>
+
+        <div>
+            <h4>Administration Portal</h4>
+            <p>Dashboard</p>
+            <p>Patient Management</p>
+            <p>Doctor Management</p>
+        </div>
+
+        <div>
+            <h4>Support</h4>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+        </div>
+
+    </div>
+
+    <div class="admin-footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Designed for Better Healthcare.</p>
+    </div>
+
+</footer>
+
+
+
+<script src="../js/admin-manage-patients.js"></script>
+
+
+</body>
+</html>

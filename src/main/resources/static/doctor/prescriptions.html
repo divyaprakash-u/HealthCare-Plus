@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescriptions | HealthCare+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header class="doctor-dashboard-header">
+
+    <div class="doctor-dashboard-logo">
+        <h2>HealthCare<span>+</span></h2>
+        <p>DOCTOR PORTAL</p>
+    </div>
+
+    <nav class="doctor-dashboard-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="patients.html">My Patients</a>
+        <a href="prescriptions.html" class="active">Prescriptions</a>
+    </nav>
+
+    <div class="doctor-dashboard-profile">
+        <div class="doctor-online-status">
+            <span></span> Online
+        </div>
+
+        <div class="doctor-profile-avatar">👨‍⚕️</div>
+
+        <div class="doctor-profile-name">
+    <h4 id="logged-doctor-name">Doctor Name</h4>
+    <p id="logged-doctor-specialization">Specialization</p>
+</div>
+    </div>
+
+</header>
+
+<!-- PRESCRIPTIONS HERO SECTION -->
+
+<section class="doctor-prescriptions-hero">
+
+    <div class="doctor-prescriptions-hero-content">
+
+        <span class="doctor-hero-badge">
+            💊 DIGITAL PRESCRIPTION MANAGEMENT
+        </span>
+
+        <h1>Manage Your <span>Prescriptions</span></h1>
+
+        <p>
+            Create, review, and manage patient prescriptions
+            with a simple digital prescription management interface.
+        </p>
+
+    </div>
+
+    <div class="doctor-prescriptions-hero-icon">
+        💊
+    </div>
+
+</section>
+
+<!-- PRESCRIPTION STATISTICS -->
+
+<section class="doctor-prescription-stats">
+
+    <div class="prescription-stat-card">
+        <div class="prescription-stat-icon">📋</div>
+        <h3>156</h3>
+        <p>Total Prescriptions</p>
+        <small>All-time sample records</small>
+    </div>
+
+    <div class="prescription-stat-card">
+        <div class="prescription-stat-icon">📅</div>
+        <h3>12</h3>
+        <p>Today's Prescriptions</p>
+        <small>Sample daily count</small>
+    </div>
+
+    <div class="prescription-stat-card">
+        <div class="prescription-stat-icon">👥</div>
+        <h3>08</h3>
+        <p>Pending Reviews</p>
+        <small>Sample review count</small>
+    </div>
+
+    <div class="prescription-stat-card">
+        <div class="prescription-stat-icon">✅</div>
+        <h3>140</h3>
+        <p>Completed</p>
+        <small>Sample completed records</small>
+    </div>
+
+</section>
+
+<!-- PRESCRIPTION MANAGEMENT SECTION -->
+
+<section class="doctor-prescription-management">
+
+    <div class="prescription-management-heading">
+        <span>PRESCRIPTION RECORDS</span>
+        <h2>Manage Prescriptions</h2>
+        <p>Search and filter patient prescription records.</p>
+    </div>
+
+    <div class="prescription-filter-bar">
+
+        <div class="prescription-search-box">
+            <input
+                type="text"
+                id="prescription-search"
+                placeholder="🔍 Search by patient name or prescription ID..."
+            >
+        </div>
+
+        <select id="prescription-status-filter">
+            <option value="all">All Status</option>
+            <option value="completed">Completed</option>
+            <option value="pending">Pending</option>
+        </select>
+
+        <input
+            type="date"
+            id="prescription-date-filter"
+        >
+
+    </div>
+
+</section>
+
+<!-- PRESCRIPTION RECORDS TABLE -->
+
+<section class="doctor-prescription-directory">
+
+    <div class="prescription-directory-heading">
+        <div>
+            <h3>Patient Prescription Records</h3>
+            <p>View and manage recently created prescriptions.</p>
+        </div>
+
+        <span>4 Sample Records</span>
+    </div>
+
+    <div class="prescription-table-wrapper">
+
+        <div class="prescription-table-header">
+            <span>Patient Details</span>
+            <span>Prescription ID</span>
+            <span>Date</span>
+            <span>Medication</span>
+            <span>Status</span>
+            <span>Action</span>
+        </div>
+
+        <!-- PRESCRIPTION ROW 1 -->
+
+        <div class="prescription-table-row"
+             data-status="completed">
+
+            <div class="prescription-patient-info">
+                <div class="prescription-avatar">👨</div>
+                <div>
+                    <h4>Rahul Sharma</h4>
+                    <p>HC-PAT-1001</p>
+                </div>
+            </div>
+
+            <span>PRE-001</span>
+            <span>14 Dec 2026</span>
+            <span>Atorvastatin</span>
+
+            <span class="prescription-completed-status">
+                Completed
+            </span>
+
+            <button class="prescription-view-btn">
+                View
+            </button>
+
+        </div>
+
+        <!-- PRESCRIPTION ROW 2 -->
+
+        <div class="prescription-table-row"
+             data-status="pending">
+
+            <div class="prescription-patient-info">
+                <div class="prescription-avatar">👩</div>
+                <div>
+                    <h4>Priya Kumar</h4>
+                    <p>HC-PAT-1002</p>
+                </div>
+            </div>
+
+            <span>PRE-002</span>
+            <span>14 Dec 2026</span>
+            <span>Vitamin D3</span>
+
+            <span class="prescription-pending-status">
+                Pending
+            </span>
+
+            <button class="prescription-view-btn">
+                View
+            </button>
+
+        </div>
+
+        <!-- PRESCRIPTION ROW 3 -->
+
+        <div class="prescription-table-row"
+             data-status="completed">
+
+            <div class="prescription-patient-info">
+                <div class="prescription-avatar">👨</div>
+                <div>
+                    <h4>Arun Raj</h4>
+                    <p>HC-PAT-1003</p>
+                </div>
+            </div>
+
+            <span>PRE-003</span>
+            <span>10 Dec 2026</span>
+            <span>Metformin</span>
+
+            <span class="prescription-completed-status">
+                Completed
+            </span>
+
+            <button class="prescription-view-btn">
+                View
+            </button>
+
+        </div>
+
+        <!-- PRESCRIPTION ROW 4 -->
+
+        <div class="prescription-table-row"
+             data-status="pending">
+
+            <div class="prescription-patient-info">
+                <div class="prescription-avatar">👩</div>
+                <div>
+                    <h4>Divya S</h4>
+                    <p>HC-PAT-1004</p>
+                </div>
+            </div>
+
+            <span>PRE-004</span>
+            <span>13 Dec 2026</span>
+            <span>Calcium Supplement</span>
+
+            <span class="prescription-pending-status">
+                Pending
+            </span>
+
+            <button class="prescription-view-btn">
+                View
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRESCRIPTION DETAILS MODAL -->
+
+<div class="prescription-modal" id="prescription-modal">
+
+    <div class="prescription-modal-content">
+
+        <button class="prescription-modal-close"
+                id="close-prescription-modal">
+            &times;
+        </button>
+
+        <h2>Prescription Details</h2>
+        <p class="prescription-modal-subtitle">
+            Patient prescription information
+        </p>
+
+        <div class="prescription-modal-details">
+
+            <p><strong>Patient Name:</strong>
+                <span id="modal-patient-name"></span>
+            </p>
+
+            <p><strong>Patient ID:</strong>
+                <span id="modal-patient-id"></span>
+            </p>
+
+            <p><strong>Prescription ID:</strong>
+                <span id="modal-prescription-id"></span>
+            </p>
+
+            <p><strong>Date:</strong>
+                <span id="modal-prescription-date"></span>
+            </p>
+
+            <p><strong>Medication:</strong>
+                <span id="modal-medication"></span>
+            </p>
+
+            <p><strong>Status:</strong>
+                <span id="modal-prescription-status"></span>
+            </p>
+
+        </div>
+
+        <p class="prescription-demo-note">
+            Demo information only — not a valid medical prescription.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+
+<!-- DOCTOR FOOTER -->
+
+<footer class="doctor-dashboard-footer">
+
+    <div class="doctor-footer-content">
+
+        <div class="doctor-footer-brand">
+            <h2>HealthCare<span>+</span></h2>
+            <p>Your Health, Our Priority.</p>
+            <p>Empowering healthcare professionals with simple and modern digital healthcare tools.</p>
+        </div>
+
+        <div class="doctor-footer-links">
+            <h3>Doctor Portal</h3>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="appointments.html">Appointments</a>
+            <a href="patients.html">Patient Records</a>
+            <a href="prescriptions.html">Prescriptions</a>
+        </div>
+
+        <div class="doctor-footer-support">
+            <h3>Professional Support</h3>
+            <p>Email: support@healthcareplus.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Monday - Saturday</p>
+        </div>
+
+    </div>
+
+    <div class="doctor-footer-bottom">
+        <p>© 2026 HealthCare+. All Rights Reserved.</p>
+        <p>Designed for Better Healthcare.</p>
+    </div>
+
+</footer>
+
+<script src="../js/doctor-prescriptions.js"></script>
+<script src="../js/doctor-dashboard.js"></script>
+</body>
+
+</html>
